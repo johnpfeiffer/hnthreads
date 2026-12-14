@@ -7,18 +7,46 @@
     "source_url": "https://api-docs.deepseek.com/zh-cn/updates/",
     "posted": "2026-12-14T12:40:17.000Z",
     "analyzed_at": "2026-12-14",
-    "total_comments": 395
+    "total_comments": 468
   },
   "coverage": {
     "all_authors_included": true,
-    "accessible_comments": 395,
-    "unique_authors": 261,
-    "insightful_comments": 132,
-    "pattern_comments": 56,
-    "authors_with_account_metadata": 68,
+    "accessible_comments": 468,
+    "unique_authors": 303,
+    "insightful_comments": 165,
+    "pattern_comments": 66,
+    "authors_with_account_metadata": 80,
     "note": "Every accessible comment ID is indexed by author. Account metadata is null when it was not fetched. This is observed activity evidence, not a reputation score."
   },
   "authors": {
+    "0_____0": {
+      "comment_ids": [
+        50891691
+      ],
+      "comments_in_thread": 1,
+      "insightful_comment_ids": [
+        50891691
+      ],
+      "insightful_comments": 1,
+      "pattern_comment_ids": [],
+      "pattern_comments": 0,
+      "first_hand_comment_ids": [
+        50891691
+      ],
+      "first_hand_comments": 1,
+      "topics": [
+        "personal_agents",
+        "privacy",
+        "usage_costs"
+      ],
+      "pattern_categories": [],
+      "promotion_targets": [],
+      "account_created": null,
+      "account_karma": null,
+      "account_metadata_status": "not_fetched",
+      "account_metadata_fetched_at": null,
+      "account_metadata_snapshot_date": null
+    },
     "15155": {
       "comment_ids": [
         50890664
@@ -67,7 +95,7 @@
       "account_created": "2026-08-15",
       "account_karma": 12,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:51:40.799578+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "340h834430h43": {
@@ -131,6 +159,35 @@
       "account_metadata_fetched_at": null,
       "account_metadata_snapshot_date": null
     },
+    "AIShill101": {
+      "comment_ids": [
+        50891885,
+        50891992,
+        50892033,
+        50892052
+      ],
+      "comments_in_thread": 4,
+      "insightful_comment_ids": [],
+      "insightful_comments": 0,
+      "pattern_comment_ids": [
+        50892033
+      ],
+      "pattern_comments": 1,
+      "first_hand_comment_ids": [],
+      "first_hand_comments": 0,
+      "topics": [],
+      "pattern_categories": [
+        "cheerful_anecdote"
+      ],
+      "promotion_targets": [
+        "deepseek"
+      ],
+      "account_created": "2026-11-20",
+      "account_karma": 9,
+      "account_metadata_status": "fetched",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
+      "account_metadata_snapshot_date": "2026-12-14"
+    },
     "A_D_E_P_T": {
       "comment_ids": [
         50890233
@@ -174,8 +231,28 @@
       "account_created": "2025-08-20",
       "account_karma": 2208,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:51:40.799578+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
+    },
+    "Ambolia": {
+      "comment_ids": [
+        50891497
+      ],
+      "comments_in_thread": 1,
+      "insightful_comment_ids": [],
+      "insightful_comments": 0,
+      "pattern_comment_ids": [],
+      "pattern_comments": 0,
+      "first_hand_comment_ids": [],
+      "first_hand_comments": 0,
+      "topics": [],
+      "pattern_categories": [],
+      "promotion_targets": [],
+      "account_created": null,
+      "account_karma": null,
+      "account_metadata_status": "not_fetched",
+      "account_metadata_fetched_at": null,
+      "account_metadata_snapshot_date": null
     },
     "Amekedl": {
       "comment_ids": [
@@ -208,15 +285,17 @@
       "account_created": "2024-11-21",
       "account_karma": 101,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:53:54.282352+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "AspireOne": {
       "comment_ids": [
         50889811,
-        50889932
+        50889932,
+        50891634,
+        50892048
       ],
-      "comments_in_thread": 2,
+      "comments_in_thread": 4,
       "insightful_comment_ids": [
         50889932
       ],
@@ -302,12 +381,43 @@
       "account_metadata_fetched_at": null,
       "account_metadata_snapshot_date": null
     },
+    "CamperBob2": {
+      "comment_ids": [
+        50891855,
+        50891943,
+        50892085
+      ],
+      "comments_in_thread": 3,
+      "insightful_comment_ids": [
+        50891855
+      ],
+      "insightful_comments": 1,
+      "pattern_comment_ids": [],
+      "pattern_comments": 0,
+      "first_hand_comment_ids": [
+        50891855
+      ],
+      "first_hand_comments": 1,
+      "topics": [
+        "agent_behavior",
+        "claude_md",
+        "prompt_configuration"
+      ],
+      "pattern_categories": [],
+      "promotion_targets": [],
+      "account_created": null,
+      "account_karma": null,
+      "account_metadata_status": "not_fetched",
+      "account_metadata_fetched_at": null,
+      "account_metadata_snapshot_date": null
+    },
     "Canuck2000": {
       "comment_ids": [
         50891227,
-        50891338
+        50891338,
+        50891971
       ],
-      "comments_in_thread": 2,
+      "comments_in_thread": 3,
       "insightful_comment_ids": [],
       "insightful_comments": 0,
       "pattern_comment_ids": [],
@@ -439,7 +549,7 @@
       "account_created": "2013-10-17",
       "account_karma": 15840,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:53:54.282352+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "FrequentLurker": {
@@ -612,7 +722,7 @@
       "account_created": "2010-10-03",
       "account_karma": 27597,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:51:40.799578+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "Kuyawa": {
@@ -661,6 +771,26 @@
       "account_metadata_fetched_at": null,
       "account_metadata_snapshot_date": null
     },
+    "LeBit": {
+      "comment_ids": [
+        50891516
+      ],
+      "comments_in_thread": 1,
+      "insightful_comment_ids": [],
+      "insightful_comments": 0,
+      "pattern_comment_ids": [],
+      "pattern_comments": 0,
+      "first_hand_comment_ids": [],
+      "first_hand_comments": 0,
+      "topics": [],
+      "pattern_categories": [],
+      "promotion_targets": [],
+      "account_created": null,
+      "account_karma": null,
+      "account_metadata_status": "not_fetched",
+      "account_metadata_fetched_at": null,
+      "account_metadata_snapshot_date": null
+    },
     "LoganDark": {
       "comment_ids": [
         50889768
@@ -682,9 +812,9 @@
         "deepseek"
       ],
       "account_created": "2022-07-18",
-      "account_karma": 5058,
+      "account_karma": 5059,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:53:54.282352+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "LogicFailsMe": {
@@ -738,7 +868,7 @@
       "account_created": "2022-01-10",
       "account_karma": 3848,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:51:40.799578+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "Mashimo": {
@@ -778,9 +908,9 @@
       "pattern_categories": [],
       "promotion_targets": [],
       "account_created": "2018-02-14",
-      "account_karma": 2545,
+      "account_karma": 2543,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:51:40.799578+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "Mengkudulangsat": {
@@ -808,7 +938,7 @@
       "account_created": "2018-10-22",
       "account_karma": 1003,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:53:54.282352+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "MrPapz": {
@@ -868,9 +998,9 @@
         "deepseek"
       ],
       "account_created": "2024-09-28",
-      "account_karma": 6215,
+      "account_karma": 6222,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:51:40.799578+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "PaulKeeble": {
@@ -885,6 +1015,32 @@
       "first_hand_comment_ids": [],
       "first_hand_comments": 0,
       "topics": [],
+      "pattern_categories": [],
+      "promotion_targets": [],
+      "account_created": null,
+      "account_karma": null,
+      "account_metadata_status": "not_fetched",
+      "account_metadata_fetched_at": null,
+      "account_metadata_snapshot_date": null
+    },
+    "PcChip": {
+      "comment_ids": [
+        50891712
+      ],
+      "comments_in_thread": 1,
+      "insightful_comment_ids": [
+        50891712
+      ],
+      "insightful_comments": 1,
+      "pattern_comment_ids": [],
+      "pattern_comments": 0,
+      "first_hand_comment_ids": [],
+      "first_hand_comments": 0,
+      "topics": [
+        "chat_privacy",
+        "dsh_harness",
+        "telemetry"
+      ],
       "pattern_categories": [],
       "promotion_targets": [],
       "account_created": null,
@@ -936,9 +1092,10 @@
     },
     "SSLy": {
       "comment_ids": [
-        50889411
+        50889411,
+        50891702
       ],
-      "comments_in_thread": 1,
+      "comments_in_thread": 2,
       "insightful_comment_ids": [
         50889411
       ],
@@ -964,7 +1121,7 @@
       "account_created": "2013-08-26",
       "account_karma": 2852,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:53:54.282352+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "SecretDreams": {
@@ -1085,32 +1242,51 @@
     "Tade0": {
       "comment_ids": [
         50889899,
-        50890654
+        50890654,
+        50891606,
+        50891910
       ],
-      "comments_in_thread": 2,
+      "comments_in_thread": 4,
       "insightful_comment_ids": [
         50889899,
-        50890654
+        50890654,
+        50891606,
+        50891910
       ],
-      "insightful_comments": 2,
-      "pattern_comment_ids": [],
-      "pattern_comments": 0,
+      "insightful_comments": 4,
+      "pattern_comment_ids": [
+        50891910
+      ],
+      "pattern_comments": 1,
       "first_hand_comment_ids": [
-        50890654
+        50890654,
+        50891606,
+        50891910
       ],
-      "first_hand_comments": 1,
+      "first_hand_comments": 3,
       "topics": [
         "api_pricing",
+        "firmware_analysis",
         "local_deployment",
+        "local_inference",
+        "memory_management",
+        "mixture_of_experts",
+        "open_models",
         "quantization",
+        "qwen_code_workflows",
         "subscription_economics"
       ],
-      "pattern_categories": [],
-      "promotion_targets": [],
+      "pattern_categories": [
+        "boosting",
+        "cheerful_anecdote"
+      ],
+      "promotion_targets": [
+        "deepseek"
+      ],
       "account_created": "2016-09-18",
-      "account_karma": 13620,
+      "account_karma": 13623,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:53:54.282352+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "Tepix": {
@@ -1211,6 +1387,26 @@
         50891330
       ],
       "comments_in_thread": 2,
+      "insightful_comment_ids": [],
+      "insightful_comments": 0,
+      "pattern_comment_ids": [],
+      "pattern_comments": 0,
+      "first_hand_comment_ids": [],
+      "first_hand_comments": 0,
+      "topics": [],
+      "pattern_categories": [],
+      "promotion_targets": [],
+      "account_created": null,
+      "account_karma": null,
+      "account_metadata_status": "not_fetched",
+      "account_metadata_fetched_at": null,
+      "account_metadata_snapshot_date": null
+    },
+    "__MatrixMan__": {
+      "comment_ids": [
+        50891518
+      ],
+      "comments_in_thread": 1,
       "insightful_comment_ids": [],
       "insightful_comments": 0,
       "pattern_comment_ids": [],
@@ -1327,9 +1523,9 @@
         "deepseek"
       ],
       "account_created": "2015-07-19",
-      "account_karma": 45,
+      "account_karma": 46,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:51:40.799578+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "abybaddi009": {
@@ -1361,9 +1557,9 @@
         "deepseek"
       ],
       "account_created": "2021-01-01",
-      "account_karma": 145,
+      "account_karma": 161,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:51:40.799578+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "adornKey": {
@@ -1477,16 +1673,17 @@
       "pattern_categories": [],
       "promotion_targets": [],
       "account_created": "2023-03-24",
-      "account_karma": 91,
+      "account_karma": 95,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:51:40.799578+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "albedoa": {
       "comment_ids": [
-        50890363
+        50890363,
+        50891563
       ],
-      "comments_in_thread": 1,
+      "comments_in_thread": 2,
       "insightful_comment_ids": [
         50890363
       ],
@@ -1498,6 +1695,66 @@
       "topics": [
         "cost_perception",
         "model_comparison"
+      ],
+      "pattern_categories": [],
+      "promotion_targets": [],
+      "account_created": null,
+      "account_karma": null,
+      "account_metadata_status": "not_fetched",
+      "account_metadata_fetched_at": null,
+      "account_metadata_snapshot_date": null
+    },
+    "aleqs": {
+      "comment_ids": [
+        50891827
+      ],
+      "comments_in_thread": 1,
+      "insightful_comment_ids": [
+        50891827
+      ],
+      "insightful_comments": 1,
+      "pattern_comment_ids": [
+        50891827
+      ],
+      "pattern_comments": 1,
+      "first_hand_comment_ids": [],
+      "first_hand_comments": 0,
+      "topics": [
+        "deepseek_api",
+        "openrouter",
+        "subscription_pricing"
+      ],
+      "pattern_categories": [
+        "boosting"
+      ],
+      "promotion_targets": [
+        "deepseek"
+      ],
+      "account_created": "2026-04-24",
+      "account_karma": 355,
+      "account_metadata_status": "fetched",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
+      "account_metadata_snapshot_date": "2026-12-14"
+    },
+    "alex-moon": {
+      "comment_ids": [
+        50891925
+      ],
+      "comments_in_thread": 1,
+      "insightful_comment_ids": [
+        50891925
+      ],
+      "insightful_comments": 1,
+      "pattern_comment_ids": [],
+      "pattern_comments": 0,
+      "first_hand_comment_ids": [
+        50891925
+      ],
+      "first_hand_comments": 1,
+      "topics": [
+        "model_migration",
+        "model_regressions",
+        "output_quality"
       ],
       "pattern_categories": [],
       "promotion_targets": [],
@@ -1639,7 +1896,7 @@
       "account_created": "2025-06-30",
       "account_karma": 12,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:51:40.799578+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "ardme": {
@@ -1685,9 +1942,10 @@
     "arvid-lind": {
       "comment_ids": [
         50891021,
-        50891297
+        50891297,
+        50891571
       ],
-      "comments_in_thread": 2,
+      "comments_in_thread": 3,
       "insightful_comment_ids": [],
       "insightful_comments": 0,
       "pattern_comment_ids": [],
@@ -1750,9 +2008,9 @@
         "deepseek"
       ],
       "account_created": "2019-10-18",
-      "account_karma": 812,
+      "account_karma": 813,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:51:40.799578+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "atemerev": {
@@ -1785,7 +2043,7 @@
       "account_created": "2013-09-17",
       "account_karma": 7493,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:51:40.799578+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "atwrk": {
@@ -2000,6 +2258,31 @@
       "account_metadata_fetched_at": null,
       "account_metadata_snapshot_date": null
     },
+    "buremba": {
+      "comment_ids": [
+        50891499
+      ],
+      "comments_in_thread": 1,
+      "insightful_comment_ids": [
+        50891499
+      ],
+      "insightful_comments": 1,
+      "pattern_comment_ids": [],
+      "pattern_comments": 0,
+      "first_hand_comment_ids": [],
+      "first_hand_comments": 0,
+      "topics": [
+        "openai_api",
+        "persistent_reasoning"
+      ],
+      "pattern_categories": [],
+      "promotion_targets": [],
+      "account_created": null,
+      "account_karma": null,
+      "account_metadata_status": "not_fetched",
+      "account_metadata_fetched_at": null,
+      "account_metadata_snapshot_date": null
+    },
     "busssard": {
       "comment_ids": [
         50890883
@@ -2012,6 +2295,31 @@
       "first_hand_comment_ids": [],
       "first_hand_comments": 0,
       "topics": [],
+      "pattern_categories": [],
+      "promotion_targets": [],
+      "account_created": null,
+      "account_karma": null,
+      "account_metadata_status": "not_fetched",
+      "account_metadata_fetched_at": null,
+      "account_metadata_snapshot_date": null
+    },
+    "buster": {
+      "comment_ids": [
+        50892080
+      ],
+      "comments_in_thread": 1,
+      "insightful_comment_ids": [
+        50892080
+      ],
+      "insightful_comments": 1,
+      "pattern_comment_ids": [],
+      "pattern_comments": 0,
+      "first_hand_comment_ids": [],
+      "first_hand_comments": 0,
+      "topics": [
+        "api_versioning",
+        "model_routing"
+      ],
       "pattern_categories": [],
       "promotion_targets": [],
       "account_created": null,
@@ -2043,7 +2351,7 @@
       "account_created": "2026-12-01",
       "account_karma": 1,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:51:40.799578+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "caidehen": {
@@ -2099,6 +2407,35 @@
       "first_hand_comment_ids": [],
       "first_hand_comments": 0,
       "topics": [],
+      "pattern_categories": [],
+      "promotion_targets": [],
+      "account_created": null,
+      "account_karma": null,
+      "account_metadata_status": "not_fetched",
+      "account_metadata_fetched_at": null,
+      "account_metadata_snapshot_date": null
+    },
+    "cityofdelusion": {
+      "comment_ids": [
+        50891953
+      ],
+      "comments_in_thread": 1,
+      "insightful_comment_ids": [
+        50891953
+      ],
+      "insightful_comments": 1,
+      "pattern_comment_ids": [],
+      "pattern_comments": 0,
+      "first_hand_comment_ids": [
+        50891953
+      ],
+      "first_hand_comments": 1,
+      "topics": [
+        "coding_agents",
+        "cost_value",
+        "head_to_head_evaluation",
+        "model_limitations"
+      ],
       "pattern_categories": [],
       "promotion_targets": [],
       "account_created": null,
@@ -2222,9 +2559,10 @@
     "constantius": {
       "comment_ids": [
         50889665,
-        50890323
+        50890323,
+        50891941
       ],
-      "comments_in_thread": 2,
+      "comments_in_thread": 3,
       "insightful_comment_ids": [
         50889665,
         50890323
@@ -2254,7 +2592,7 @@
       "account_created": "2025-10-05",
       "account_karma": 304,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:53:54.282352+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "cyanydeez": {
@@ -2323,6 +2661,26 @@
       "account_metadata_fetched_at": null,
       "account_metadata_snapshot_date": null
     },
+    "davsti4": {
+      "comment_ids": [
+        50891627
+      ],
+      "comments_in_thread": 1,
+      "insightful_comment_ids": [],
+      "insightful_comments": 0,
+      "pattern_comment_ids": [],
+      "pattern_comments": 0,
+      "first_hand_comment_ids": [],
+      "first_hand_comments": 0,
+      "topics": [],
+      "pattern_categories": [],
+      "promotion_targets": [],
+      "account_created": null,
+      "account_karma": null,
+      "account_metadata_status": "not_fetched",
+      "account_metadata_fetched_at": null,
+      "account_metadata_snapshot_date": null
+    },
     "deagle50": {
       "comment_ids": [
         50891462
@@ -2342,6 +2700,32 @@
       "account_metadata_status": "not_fetched",
       "account_metadata_fetched_at": null,
       "account_metadata_snapshot_date": null
+    },
+    "declan_roberts": {
+      "comment_ids": [
+        50891825
+      ],
+      "comments_in_thread": 1,
+      "insightful_comment_ids": [],
+      "insightful_comments": 0,
+      "pattern_comment_ids": [
+        50891825
+      ],
+      "pattern_comments": 1,
+      "first_hand_comment_ids": [],
+      "first_hand_comments": 0,
+      "topics": [],
+      "pattern_categories": [
+        "cheerful_anecdote"
+      ],
+      "promotion_targets": [
+        "deepseek"
+      ],
+      "account_created": "2023-07-18",
+      "account_karma": 2946,
+      "account_metadata_status": "fetched",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
+      "account_metadata_snapshot_date": "2026-12-14"
     },
     "dev0p": {
       "comment_ids": [
@@ -2366,7 +2750,7 @@
       "account_created": "2024-10-22",
       "account_karma": 486,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:51:40.799578+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "dgacmu": {
@@ -2406,6 +2790,34 @@
       "first_hand_comment_ids": [],
       "first_hand_comments": 0,
       "topics": [],
+      "pattern_categories": [],
+      "promotion_targets": [],
+      "account_created": null,
+      "account_karma": null,
+      "account_metadata_status": "not_fetched",
+      "account_metadata_fetched_at": null,
+      "account_metadata_snapshot_date": null
+    },
+    "dingi": {
+      "comment_ids": [
+        50892113
+      ],
+      "comments_in_thread": 1,
+      "insightful_comment_ids": [
+        50892113
+      ],
+      "insightful_comments": 1,
+      "pattern_comment_ids": [],
+      "pattern_comments": 0,
+      "first_hand_comment_ids": [
+        50892113
+      ],
+      "first_hand_comments": 1,
+      "topics": [
+        "agent_harnesses",
+        "dynamic_skill_injection",
+        "tool_call_interception"
+      ],
       "pattern_categories": [],
       "promotion_targets": [],
       "account_created": null,
@@ -2485,8 +2897,28 @@
       "account_created": "2022-03-23",
       "account_karma": 2171,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:53:54.282352+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
+    },
+    "dominotw": {
+      "comment_ids": [
+        50891858
+      ],
+      "comments_in_thread": 1,
+      "insightful_comment_ids": [],
+      "insightful_comments": 0,
+      "pattern_comment_ids": [],
+      "pattern_comments": 0,
+      "first_hand_comment_ids": [],
+      "first_hand_comments": 0,
+      "topics": [],
+      "pattern_categories": [],
+      "promotion_targets": [],
+      "account_created": null,
+      "account_karma": null,
+      "account_metadata_status": "not_fetched",
+      "account_metadata_fetched_at": null,
+      "account_metadata_snapshot_date": null
     },
     "dot42": {
       "comment_ids": [
@@ -2508,9 +2940,63 @@
       "account_metadata_fetched_at": null,
       "account_metadata_snapshot_date": null
     },
+    "drannex": {
+      "comment_ids": [
+        50891835
+      ],
+      "comments_in_thread": 1,
+      "insightful_comment_ids": [
+        50891835
+      ],
+      "insightful_comments": 1,
+      "pattern_comment_ids": [
+        50891835
+      ],
+      "pattern_comments": 1,
+      "first_hand_comment_ids": [
+        50891835
+      ],
+      "first_hand_comments": 1,
+      "topics": [
+        "cost_and_latency_comparison",
+        "deepseek_api",
+        "opencode_go"
+      ],
+      "pattern_categories": [
+        "cheerful_anecdote"
+      ],
+      "promotion_targets": [
+        "deepseek"
+      ],
+      "account_created": "2013-10-21",
+      "account_karma": 1455,
+      "account_metadata_status": "fetched",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
+      "account_metadata_snapshot_date": "2026-12-14"
+    },
     "dude250711": {
       "comment_ids": [
         50889140
+      ],
+      "comments_in_thread": 1,
+      "insightful_comment_ids": [],
+      "insightful_comments": 0,
+      "pattern_comment_ids": [],
+      "pattern_comments": 0,
+      "first_hand_comment_ids": [],
+      "first_hand_comments": 0,
+      "topics": [],
+      "pattern_categories": [],
+      "promotion_targets": [],
+      "account_created": null,
+      "account_karma": null,
+      "account_metadata_status": "not_fetched",
+      "account_metadata_fetched_at": null,
+      "account_metadata_snapshot_date": null
+    },
+    "dyyd3333": {
+      "comment_ids": [
+        50891920
       ],
       "comments_in_thread": 1,
       "insightful_comment_ids": [],
@@ -2636,9 +3122,9 @@
       "pattern_categories": [],
       "promotion_targets": [],
       "account_created": "2020-03-14",
-      "account_karma": 13792,
+      "account_karma": 13793,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:51:40.799578+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "ericLKIM": {
@@ -2664,7 +3150,7 @@
       "account_created": "2026-08-22",
       "account_karma": 3,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:53:54.282352+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "ericmay": {
@@ -2679,6 +3165,32 @@
       "first_hand_comment_ids": [],
       "first_hand_comments": 0,
       "topics": [],
+      "pattern_categories": [],
+      "promotion_targets": [],
+      "account_created": null,
+      "account_karma": null,
+      "account_metadata_status": "not_fetched",
+      "account_metadata_fetched_at": null,
+      "account_metadata_snapshot_date": null
+    },
+    "ericpauley": {
+      "comment_ids": [
+        50892069
+      ],
+      "comments_in_thread": 1,
+      "insightful_comment_ids": [
+        50892069
+      ],
+      "insightful_comments": 1,
+      "pattern_comment_ids": [],
+      "pattern_comments": 0,
+      "first_hand_comment_ids": [],
+      "first_hand_comments": 0,
+      "topics": [
+        "gpu_business_models",
+        "inference_providers",
+        "openrouter"
+      ],
       "pattern_categories": [],
       "promotion_targets": [],
       "account_created": null,
@@ -2714,9 +3226,9 @@
       "pattern_categories": [],
       "promotion_targets": [],
       "account_created": "2024-12-26",
-      "account_karma": 3004,
+      "account_karma": 3005,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:51:40.799578+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "est": {
@@ -2764,8 +3276,28 @@
       "account_created": "2023-02-18",
       "account_karma": 306,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:53:54.282352+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
+    },
+    "falsemyrmidon": {
+      "comment_ids": [
+        50891989
+      ],
+      "comments_in_thread": 1,
+      "insightful_comment_ids": [],
+      "insightful_comments": 0,
+      "pattern_comment_ids": [],
+      "pattern_comments": 0,
+      "first_hand_comment_ids": [],
+      "first_hand_comments": 0,
+      "topics": [],
+      "pattern_categories": [],
+      "promotion_targets": [],
+      "account_created": null,
+      "account_karma": null,
+      "account_metadata_status": "not_fetched",
+      "account_metadata_fetched_at": null,
+      "account_metadata_snapshot_date": null
     },
     "fdsjgfklsfd": {
       "comment_ids": [
@@ -2823,7 +3355,7 @@
       "account_created": "2026-05-08",
       "account_karma": 154,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:53:54.282352+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "freakynit": {
@@ -2889,9 +3421,9 @@
         "deepseek"
       ],
       "account_created": "2026-12-02",
-      "account_karma": 512,
+      "account_karma": 514,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:51:40.799578+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "gekoxyz": {
@@ -2943,9 +3475,10 @@
     },
     "ghrl": {
       "comment_ids": [
-        50891274
+        50891274,
+        50891657
       ],
-      "comments_in_thread": 1,
+      "comments_in_thread": 2,
       "insightful_comment_ids": [],
       "insightful_comments": 0,
       "pattern_comment_ids": [],
@@ -2953,6 +3486,32 @@
       "first_hand_comment_ids": [],
       "first_hand_comments": 0,
       "topics": [],
+      "pattern_categories": [],
+      "promotion_targets": [],
+      "account_created": null,
+      "account_karma": null,
+      "account_metadata_status": "not_fetched",
+      "account_metadata_fetched_at": null,
+      "account_metadata_snapshot_date": null
+    },
+    "gpugreg": {
+      "comment_ids": [
+        50891645
+      ],
+      "comments_in_thread": 1,
+      "insightful_comment_ids": [
+        50891645
+      ],
+      "insightful_comments": 1,
+      "pattern_comment_ids": [],
+      "pattern_comments": 0,
+      "first_hand_comment_ids": [],
+      "first_hand_comments": 0,
+      "topics": [
+        "local_inference",
+        "model_quantization",
+        "performance_benchmarks"
+      ],
       "pattern_categories": [],
       "promotion_targets": [],
       "account_created": null,
@@ -3006,13 +3565,15 @@
     },
     "harias": {
       "comment_ids": [
-        50890430
+        50890430,
+        50891496
       ],
-      "comments_in_thread": 1,
+      "comments_in_thread": 2,
       "insightful_comment_ids": [
-        50890430
+        50890430,
+        50891496
       ],
-      "insightful_comments": 1,
+      "insightful_comments": 2,
       "pattern_comment_ids": [],
       "pattern_comments": 0,
       "first_hand_comment_ids": [
@@ -3020,16 +3581,19 @@
       ],
       "first_hand_comments": 1,
       "topics": [
+        "agent_harnesses",
+        "api_pricing",
         "api_workflow",
+        "cost_comparison",
         "harness_access"
       ],
       "pattern_categories": [],
       "promotion_targets": [],
-      "account_created": null,
-      "account_karma": null,
-      "account_metadata_status": "not_fetched",
-      "account_metadata_fetched_at": null,
-      "account_metadata_snapshot_date": null
+      "account_created": "2018-03-09",
+      "account_karma": 878,
+      "account_metadata_status": "fetched",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
+      "account_metadata_snapshot_date": "2026-12-14"
     },
     "hirako2000": {
       "comment_ids": [
@@ -3054,7 +3618,7 @@
       "account_created": "2017-05-24",
       "account_karma": 2477,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:51:40.799578+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "horsawlarway": {
@@ -3101,6 +3665,32 @@
       "account_metadata_status": "not_fetched",
       "account_metadata_fetched_at": null,
       "account_metadata_snapshot_date": null
+    },
+    "hyperpape": {
+      "comment_ids": [
+        50891709
+      ],
+      "comments_in_thread": 1,
+      "insightful_comment_ids": [],
+      "insightful_comments": 0,
+      "pattern_comment_ids": [
+        50891709
+      ],
+      "pattern_comments": 1,
+      "first_hand_comment_ids": [],
+      "first_hand_comments": 0,
+      "topics": [],
+      "pattern_categories": [
+        "boosting"
+      ],
+      "promotion_targets": [
+        "other"
+      ],
+      "account_created": "2012-07-16",
+      "account_karma": 10289,
+      "account_metadata_status": "fetched",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
+      "account_metadata_snapshot_date": "2026-12-14"
     },
     "internet_points": {
       "comment_ids": [
@@ -3171,9 +3761,9 @@
       "pattern_categories": [],
       "promotion_targets": [],
       "account_created": "2019-12-29",
-      "account_karma": 4498,
+      "account_karma": 4506,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:51:40.799578+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "isqueiros": {
@@ -3258,10 +3848,38 @@
       "pattern_categories": [],
       "promotion_targets": [],
       "account_created": "2008-12-06",
-      "account_karma": 249291,
+      "account_karma": 249290,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:53:54.282352+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
+    },
+    "jakswa": {
+      "comment_ids": [
+        50891522
+      ],
+      "comments_in_thread": 1,
+      "insightful_comment_ids": [
+        50891522
+      ],
+      "insightful_comments": 1,
+      "pattern_comment_ids": [],
+      "pattern_comments": 0,
+      "first_hand_comment_ids": [
+        50891522
+      ],
+      "first_hand_comments": 1,
+      "topics": [
+        "large_model_deployment",
+        "local_inference",
+        "memory_constraints"
+      ],
+      "pattern_categories": [],
+      "promotion_targets": [],
+      "account_created": null,
+      "account_karma": null,
+      "account_metadata_status": "not_fetched",
+      "account_metadata_fetched_at": null,
+      "account_metadata_snapshot_date": null
     },
     "jarym": {
       "comment_ids": [
@@ -3284,9 +3902,9 @@
         "deepseek"
       ],
       "account_created": "2017-01-22",
-      "account_karma": 3619,
+      "account_karma": 3620,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:51:40.799578+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "jdb9001": {
@@ -3363,9 +3981,9 @@
         "deepseek"
       ],
       "account_created": "2020-08-19",
-      "account_karma": 2041,
+      "account_karma": 2044,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:53:54.282352+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "jhowards": {
@@ -3390,23 +4008,32 @@
         "mixed"
       ],
       "account_created": "2026-10-23",
-      "account_karma": -3,
+      "account_karma": -2,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:55:04.251554+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "jjice": {
       "comment_ids": [
-        50889289
+        50889289,
+        50891721
       ],
-      "comments_in_thread": 1,
-      "insightful_comment_ids": [],
-      "insightful_comments": 0,
+      "comments_in_thread": 2,
+      "insightful_comment_ids": [
+        50891721
+      ],
+      "insightful_comments": 1,
       "pattern_comment_ids": [],
       "pattern_comments": 0,
-      "first_hand_comment_ids": [],
-      "first_hand_comments": 0,
-      "topics": [],
+      "first_hand_comment_ids": [
+        50891721
+      ],
+      "first_hand_comments": 1,
+      "topics": [
+        "openrouter",
+        "provider_caching",
+        "subscription_costs"
+      ],
       "pattern_categories": [],
       "promotion_targets": [],
       "account_created": null,
@@ -3512,8 +4139,36 @@
       "account_created": "2026-03-19",
       "account_karma": 2653,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:51:40.799578+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
+    },
+    "kamranjon": {
+      "comment_ids": [
+        50891626
+      ],
+      "comments_in_thread": 1,
+      "insightful_comment_ids": [
+        50891626
+      ],
+      "insightful_comments": 1,
+      "pattern_comment_ids": [],
+      "pattern_comments": 0,
+      "first_hand_comment_ids": [
+        50891626
+      ],
+      "first_hand_comments": 1,
+      "topics": [
+        "model_evaluation",
+        "multimodal_workflows",
+        "vision_capabilities"
+      ],
+      "pattern_categories": [],
+      "promotion_targets": [],
+      "account_created": null,
+      "account_karma": null,
+      "account_metadata_status": "not_fetched",
+      "account_metadata_fetched_at": null,
+      "account_metadata_snapshot_date": null
     },
     "knodi123": {
       "comment_ids": [
@@ -3574,9 +4229,10 @@
         50890598,
         50890712,
         50891009,
-        50891427
+        50891427,
+        50891635
       ],
-      "comments_in_thread": 4,
+      "comments_in_thread": 5,
       "insightful_comment_ids": [
         50890598,
         50891427
@@ -3600,7 +4256,7 @@
       "account_created": "2026-12-10",
       "account_karma": 10,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:53:54.282352+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "lewelove": {
@@ -3626,9 +4282,9 @@
         "deepseek"
       ],
       "account_created": "2026-08-10",
-      "account_karma": 64,
+      "account_karma": 66,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:51:40.799578+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "liquicity": {
@@ -3652,9 +4308,9 @@
         "deepseek"
       ],
       "account_created": "2017-05-11",
-      "account_karma": 35,
+      "account_karma": 36,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:53:54.282352+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "locknitpicker": {
@@ -3747,18 +4403,27 @@
     },
     "makapuf": {
       "comment_ids": [
-        50889931
+        50889931,
+        50891510
       ],
-      "comments_in_thread": 1,
-      "insightful_comment_ids": [],
-      "insightful_comments": 0,
+      "comments_in_thread": 2,
+      "insightful_comment_ids": [
+        50891510
+      ],
+      "insightful_comments": 1,
       "pattern_comment_ids": [
         50889931
       ],
       "pattern_comments": 1,
-      "first_hand_comment_ids": [],
-      "first_hand_comments": 0,
-      "topics": [],
+      "first_hand_comment_ids": [
+        50891510
+      ],
+      "first_hand_comments": 1,
+      "topics": [
+        "deployment_configuration",
+        "mistral_api",
+        "pi_harness"
+      ],
       "pattern_categories": [
         "cheerful_anecdote"
       ],
@@ -3768,7 +4433,7 @@
       "account_created": "2015-12-18",
       "account_karma": 2753,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:53:54.282352+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "martijnvds": {
@@ -3794,9 +4459,10 @@
     "matheusmoreira": {
       "comment_ids": [
         50890946,
-        50891014
+        50891014,
+        50891530
       ],
-      "comments_in_thread": 2,
+      "comments_in_thread": 3,
       "insightful_comment_ids": [],
       "insightful_comments": 0,
       "pattern_comment_ids": [
@@ -3813,9 +4479,9 @@
         "deepseek"
       ],
       "account_created": "2016-10-04",
-      "account_karma": 29986,
+      "account_karma": 29995,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:51:40.799578+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "maz1b": {
@@ -3841,7 +4507,7 @@
       "account_created": "2014-06-24",
       "account_karma": 593,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:51:40.799578+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "mcbuilder": {
@@ -4029,6 +4695,32 @@
       "account_metadata_fetched_at": null,
       "account_metadata_snapshot_date": null
     },
+    "montroser": {
+      "comment_ids": [
+        50891523
+      ],
+      "comments_in_thread": 1,
+      "insightful_comment_ids": [
+        50891523
+      ],
+      "insightful_comments": 1,
+      "pattern_comment_ids": [],
+      "pattern_comments": 0,
+      "first_hand_comment_ids": [],
+      "first_hand_comments": 0,
+      "topics": [
+        "hardware_requirements",
+        "local_inference",
+        "model_pruning"
+      ],
+      "pattern_categories": [],
+      "promotion_targets": [],
+      "account_created": null,
+      "account_karma": null,
+      "account_metadata_status": "not_fetched",
+      "account_metadata_fetched_at": null,
+      "account_metadata_snapshot_date": null
+    },
     "mrtx01": {
       "comment_ids": [
         50890671
@@ -4089,13 +4781,123 @@
       "account_metadata_fetched_at": null,
       "account_metadata_snapshot_date": null
     },
+    "ndriscoll": {
+      "comment_ids": [
+        50891857,
+        50892056
+      ],
+      "comments_in_thread": 2,
+      "insightful_comment_ids": [
+        50892056
+      ],
+      "insightful_comments": 1,
+      "pattern_comment_ids": [],
+      "pattern_comments": 0,
+      "first_hand_comment_ids": [],
+      "first_hand_comments": 0,
+      "topics": [
+        "access_control",
+        "open_models",
+        "usage_restrictions"
+      ],
+      "pattern_categories": [],
+      "promotion_targets": [],
+      "account_created": null,
+      "account_karma": null,
+      "account_metadata_status": "not_fetched",
+      "account_metadata_fetched_at": null,
+      "account_metadata_snapshot_date": null
+    },
+    "neural_thing": {
+      "comment_ids": [
+        50891548
+      ],
+      "comments_in_thread": 1,
+      "insightful_comment_ids": [],
+      "insightful_comments": 0,
+      "pattern_comment_ids": [],
+      "pattern_comments": 0,
+      "first_hand_comment_ids": [],
+      "first_hand_comments": 0,
+      "topics": [],
+      "pattern_categories": [],
+      "promotion_targets": [],
+      "account_created": null,
+      "account_karma": null,
+      "account_metadata_status": "not_fetched",
+      "account_metadata_fetched_at": null,
+      "account_metadata_snapshot_date": null
+    },
+    "neuronexmachina": {
+      "comment_ids": [
+        50891589
+      ],
+      "comments_in_thread": 1,
+      "insightful_comment_ids": [
+        50891589
+      ],
+      "insightful_comments": 1,
+      "pattern_comment_ids": [],
+      "pattern_comments": 0,
+      "first_hand_comment_ids": [
+        50891589
+      ],
+      "first_hand_comments": 1,
+      "topics": [
+        "agent_harnesses",
+        "cost_optimization",
+        "prompt_caching"
+      ],
+      "pattern_categories": [],
+      "promotion_targets": [],
+      "account_created": null,
+      "account_karma": null,
+      "account_metadata_status": "not_fetched",
+      "account_metadata_fetched_at": null,
+      "account_metadata_snapshot_date": null
+    },
+    "nexawave-ai": {
+      "comment_ids": [
+        50891601
+      ],
+      "comments_in_thread": 1,
+      "insightful_comment_ids": [
+        50891601
+      ],
+      "insightful_comments": 1,
+      "pattern_comment_ids": [
+        50891601
+      ],
+      "pattern_comments": 1,
+      "first_hand_comment_ids": [
+        50891601
+      ],
+      "first_hand_comments": 1,
+      "topics": [
+        "agent_harnesses",
+        "eu_data_residency",
+        "inference_costs"
+      ],
+      "pattern_categories": [
+        "cheerful_anecdote"
+      ],
+      "promotion_targets": [
+        "deepseek"
+      ],
+      "account_created": "2023-09-02",
+      "account_karma": 51,
+      "account_metadata_status": "fetched",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
+      "account_metadata_snapshot_date": "2026-12-14"
+    },
     "nicce": {
       "comment_ids": [
         50889208,
         50889237,
-        50889375
+        50889375,
+        50891865
       ],
-      "comments_in_thread": 3,
+      "comments_in_thread": 4,
       "insightful_comment_ids": [],
       "insightful_comments": 0,
       "pattern_comment_ids": [],
@@ -4139,7 +4941,7 @@
       "account_created": "2015-05-09",
       "account_karma": 1840,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:53:54.282352+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "nine_k": {
@@ -4189,9 +4991,9 @@
         "deepseek"
       ],
       "account_created": "2026-12-14",
-      "account_karma": 141,
+      "account_karma": 149,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:53:54.282352+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "nozzlegear": {
@@ -4215,9 +5017,9 @@
         "deepseek"
       ],
       "account_created": "2015-03-29",
-      "account_karma": 5913,
+      "account_karma": 5916,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T16:00:00.438432+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "npteljes": {
@@ -4225,6 +5027,27 @@
         50889437
       ],
       "comments_in_thread": 1,
+      "insightful_comment_ids": [],
+      "insightful_comments": 0,
+      "pattern_comment_ids": [],
+      "pattern_comments": 0,
+      "first_hand_comment_ids": [],
+      "first_hand_comments": 0,
+      "topics": [],
+      "pattern_categories": [],
+      "promotion_targets": [],
+      "account_created": null,
+      "account_karma": null,
+      "account_metadata_status": "not_fetched",
+      "account_metadata_fetched_at": null,
+      "account_metadata_snapshot_date": null
+    },
+    "nvme0n1p1": {
+      "comment_ids": [
+        50891738,
+        50891813
+      ],
+      "comments_in_thread": 2,
       "insightful_comment_ids": [],
       "insightful_comments": 0,
       "pattern_comment_ids": [],
@@ -4263,7 +5086,7 @@
       "account_created": "2018-09-13",
       "account_karma": 213,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:51:40.799578+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "oblio": {
@@ -4364,28 +5187,34 @@
     "ozgrakkurt": {
       "comment_ids": [
         50889722,
-        50890297
+        50890297,
+        50891832
       ],
-      "comments_in_thread": 2,
+      "comments_in_thread": 3,
       "insightful_comment_ids": [
-        50890297
+        50890297,
+        50891832
       ],
-      "insightful_comments": 1,
+      "insightful_comments": 2,
       "pattern_comment_ids": [],
       "pattern_comments": 0,
-      "first_hand_comment_ids": [],
-      "first_hand_comments": 0,
+      "first_hand_comment_ids": [
+        50891832
+      ],
+      "first_hand_comments": 1,
       "topics": [
+        "code_editing_behavior",
         "provider_pricing",
-        "serving_performance"
+        "serving_performance",
+        "unwanted_code_comments"
       ],
       "pattern_categories": [],
       "promotion_targets": [],
-      "account_created": null,
-      "account_karma": null,
-      "account_metadata_status": "not_fetched",
-      "account_metadata_fetched_at": null,
-      "account_metadata_snapshot_date": null
+      "account_created": "2023-08-18",
+      "account_karma": 1467,
+      "account_metadata_status": "fetched",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
+      "account_metadata_snapshot_date": "2026-12-14"
     },
     "p2detar": {
       "comment_ids": [
@@ -4399,6 +5228,31 @@
       "first_hand_comment_ids": [],
       "first_hand_comments": 0,
       "topics": [],
+      "pattern_categories": [],
+      "promotion_targets": [],
+      "account_created": null,
+      "account_karma": null,
+      "account_metadata_status": "not_fetched",
+      "account_metadata_fetched_at": null,
+      "account_metadata_snapshot_date": null
+    },
+    "parineum": {
+      "comment_ids": [
+        50891686
+      ],
+      "comments_in_thread": 1,
+      "insightful_comment_ids": [
+        50891686
+      ],
+      "insightful_comments": 1,
+      "pattern_comment_ids": [],
+      "pattern_comments": 0,
+      "first_hand_comment_ids": [],
+      "first_hand_comments": 0,
+      "topics": [
+        "benchmark_evaluation",
+        "benchmark_overfitting"
+      ],
       "pattern_categories": [],
       "promotion_targets": [],
       "account_created": null,
@@ -4516,6 +5370,31 @@
       "account_metadata_fetched_at": null,
       "account_metadata_snapshot_date": null
     },
+    "pizza234": {
+      "comment_ids": [
+        50891587
+      ],
+      "comments_in_thread": 1,
+      "insightful_comment_ids": [
+        50891587
+      ],
+      "insightful_comments": 1,
+      "pattern_comment_ids": [],
+      "pattern_comments": 0,
+      "first_hand_comment_ids": [],
+      "first_hand_comments": 0,
+      "topics": [
+        "cybersecurity_defense",
+        "patch_management"
+      ],
+      "pattern_categories": [],
+      "promotion_targets": [],
+      "account_created": null,
+      "account_karma": null,
+      "account_metadata_status": "not_fetched",
+      "account_metadata_fetched_at": null,
+      "account_metadata_snapshot_date": null
+    },
     "plagiarist": {
       "comment_ids": [
         50890219,
@@ -4614,7 +5493,7 @@
       "account_created": "2022-12-25",
       "account_karma": 1250,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:53:54.282352+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "pmoriarty": {
@@ -4660,9 +5539,9 @@
         "deepseek"
       ],
       "account_created": "2025-12-12",
-      "account_karma": 120,
+      "account_karma": 127,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:51:40.799578+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "pu_pe": {
@@ -4694,9 +5573,10 @@
     },
     "pupppet": {
       "comment_ids": [
-        50889436
+        50889436,
+        50892057
       ],
-      "comments_in_thread": 1,
+      "comments_in_thread": 2,
       "insightful_comment_ids": [],
       "insightful_comments": 0,
       "pattern_comment_ids": [
@@ -4713,10 +5593,50 @@
         "deepseek"
       ],
       "account_created": "2012-05-24",
-      "account_karma": 3381,
+      "account_karma": 3380,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:51:40.799578+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
+    },
+    "qlte": {
+      "comment_ids": [
+        50892110
+      ],
+      "comments_in_thread": 1,
+      "insightful_comment_ids": [],
+      "insightful_comments": 0,
+      "pattern_comment_ids": [],
+      "pattern_comments": 0,
+      "first_hand_comment_ids": [],
+      "first_hand_comments": 0,
+      "topics": [],
+      "pattern_categories": [],
+      "promotion_targets": [],
+      "account_created": null,
+      "account_karma": null,
+      "account_metadata_status": "not_fetched",
+      "account_metadata_fetched_at": null,
+      "account_metadata_snapshot_date": null
+    },
+    "qwerpy": {
+      "comment_ids": [
+        50891565
+      ],
+      "comments_in_thread": 1,
+      "insightful_comment_ids": [],
+      "insightful_comments": 0,
+      "pattern_comment_ids": [],
+      "pattern_comments": 0,
+      "first_hand_comment_ids": [],
+      "first_hand_comments": 0,
+      "topics": [],
+      "pattern_categories": [],
+      "promotion_targets": [],
+      "account_created": null,
+      "account_karma": null,
+      "account_metadata_status": "not_fetched",
+      "account_metadata_fetched_at": null,
+      "account_metadata_snapshot_date": null
     },
     "ramon156": {
       "comment_ids": [
@@ -4747,9 +5667,9 @@
         "other"
       ],
       "account_created": "2023-01-04",
-      "account_karma": 3459,
+      "account_karma": 3461,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:51:40.799578+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "rendaw": {
@@ -4793,9 +5713,9 @@
         "deepseek"
       ],
       "account_created": "2026-06-02",
-      "account_karma": 99,
+      "account_karma": 98,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:53:54.282352+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "rglullis": {
@@ -4862,12 +5782,32 @@
       "account_created": "2007-04-30",
       "account_karma": 3175,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:51:40.799578+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "rolosa": {
       "comment_ids": [
         50890285
+      ],
+      "comments_in_thread": 1,
+      "insightful_comment_ids": [],
+      "insightful_comments": 0,
+      "pattern_comment_ids": [],
+      "pattern_comments": 0,
+      "first_hand_comment_ids": [],
+      "first_hand_comments": 0,
+      "topics": [],
+      "pattern_categories": [],
+      "promotion_targets": [],
+      "account_created": null,
+      "account_karma": null,
+      "account_metadata_status": "not_fetched",
+      "account_metadata_fetched_at": null,
+      "account_metadata_snapshot_date": null
+    },
+    "rpdillon": {
+      "comment_ids": [
+        50891805
       ],
       "comments_in_thread": 1,
       "insightful_comment_ids": [],
@@ -4897,6 +5837,34 @@
       "first_hand_comment_ids": [],
       "first_hand_comments": 0,
       "topics": [],
+      "pattern_categories": [],
+      "promotion_targets": [],
+      "account_created": null,
+      "account_karma": null,
+      "account_metadata_status": "not_fetched",
+      "account_metadata_fetched_at": null,
+      "account_metadata_snapshot_date": null
+    },
+    "ryandrake": {
+      "comment_ids": [
+        50891958
+      ],
+      "comments_in_thread": 1,
+      "insightful_comment_ids": [
+        50891958
+      ],
+      "insightful_comments": 1,
+      "pattern_comment_ids": [],
+      "pattern_comments": 0,
+      "first_hand_comment_ids": [
+        50891958
+      ],
+      "first_hand_comments": 1,
+      "topics": [
+        "code_comments",
+        "model_verbosity",
+        "prompt_engineering"
+      ],
       "pattern_categories": [],
       "promotion_targets": [],
       "account_created": null,
@@ -4958,18 +5926,25 @@
     "segmondy": {
       "comment_ids": [
         50889449,
-        50889510
+        50889510,
+        50891826,
+        50891863
       ],
-      "comments_in_thread": 2,
-      "insightful_comment_ids": [],
-      "insightful_comments": 0,
+      "comments_in_thread": 4,
+      "insightful_comment_ids": [
+        50891863
+      ],
+      "insightful_comments": 1,
       "pattern_comment_ids": [
         50889449
       ],
       "pattern_comments": 1,
       "first_hand_comment_ids": [],
       "first_hand_comments": 0,
-      "topics": [],
+      "topics": [
+        "model_comparison",
+        "model_size"
+      ],
       "pattern_categories": [
         "boosting",
         "cheerful_anecdote"
@@ -4978,9 +5953,9 @@
         "deepseek"
       ],
       "account_created": "2013-01-30",
-      "account_karma": 9282,
+      "account_karma": 9285,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:53:54.282352+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "seviu": {
@@ -5023,6 +5998,32 @@
       "account_metadata_status": "not_fetched",
       "account_metadata_fetched_at": null,
       "account_metadata_snapshot_date": null
+    },
+    "shafyy": {
+      "comment_ids": [
+        50891577
+      ],
+      "comments_in_thread": 1,
+      "insightful_comment_ids": [],
+      "insightful_comments": 0,
+      "pattern_comment_ids": [
+        50891577
+      ],
+      "pattern_comments": 1,
+      "first_hand_comment_ids": [],
+      "first_hand_comments": 0,
+      "topics": [],
+      "pattern_categories": [
+        "cheerful_anecdote"
+      ],
+      "promotion_targets": [
+        "deepseek"
+      ],
+      "account_created": "2016-09-10",
+      "account_karma": 6308,
+      "account_metadata_status": "fetched",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
+      "account_metadata_snapshot_date": "2026-12-14"
     },
     "sharperguy": {
       "comment_ids": [
@@ -5117,7 +6118,7 @@
       "account_created": "2025-12-10",
       "account_karma": 133,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:53:54.282352+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "skerit": {
@@ -5148,9 +6149,9 @@
         "other"
       ],
       "account_created": "2016-01-22",
-      "account_karma": 1382,
+      "account_karma": 1383,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:53:54.282352+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "skrebbel": {
@@ -5175,28 +6176,37 @@
     },
     "skrellm": {
       "comment_ids": [
-        50890522
+        50890522,
+        50891700,
+        50891975
       ],
-      "comments_in_thread": 1,
+      "comments_in_thread": 3,
       "insightful_comment_ids": [
-        50890522
+        50890522,
+        50891700,
+        50891975
       ],
-      "insightful_comments": 1,
+      "insightful_comments": 3,
       "pattern_comment_ids": [],
       "pattern_comments": 0,
       "first_hand_comment_ids": [],
       "first_hand_comments": 0,
       "topics": [
+        "capability_transparency",
+        "chinese_ai_ecosystem",
+        "gpu_infrastructure",
         "middleware",
+        "model_access",
+        "performance_comparison",
         "training_hardware"
       ],
       "pattern_categories": [],
       "promotion_targets": [],
-      "account_created": null,
-      "account_karma": null,
-      "account_metadata_status": "not_fetched",
-      "account_metadata_fetched_at": null,
-      "account_metadata_snapshot_date": null
+      "account_created": "2026-06-15",
+      "account_karma": 126,
+      "account_metadata_status": "fetched",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
+      "account_metadata_snapshot_date": "2026-12-14"
     },
     "small_model": {
       "comment_ids": [
@@ -5227,9 +6237,9 @@
         "deepseek"
       ],
       "account_created": "2026-02-05",
-      "account_karma": 353,
+      "account_karma": 356,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:51:40.799578+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "snlwl": {
@@ -5345,9 +6355,10 @@
     },
     "sunaookami": {
       "comment_ids": [
-        50889973
+        50889973,
+        50891916
       ],
-      "comments_in_thread": 1,
+      "comments_in_thread": 2,
       "insightful_comment_ids": [],
       "insightful_comments": 0,
       "pattern_comment_ids": [
@@ -5366,7 +6377,7 @@
       "account_created": "2024-03-12",
       "account_karma": 3207,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:51:40.799578+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "svcrunch": {
@@ -5421,6 +6432,32 @@
       "account_metadata_fetched_at": null,
       "account_metadata_snapshot_date": null
     },
+    "switchbak": {
+      "comment_ids": [
+        50891995
+      ],
+      "comments_in_thread": 1,
+      "insightful_comment_ids": [],
+      "insightful_comments": 0,
+      "pattern_comment_ids": [
+        50891995
+      ],
+      "pattern_comments": 1,
+      "first_hand_comment_ids": [],
+      "first_hand_comments": 0,
+      "topics": [],
+      "pattern_categories": [
+        "boosting"
+      ],
+      "promotion_targets": [
+        "google"
+      ],
+      "account_created": "2014-03-06",
+      "account_karma": 3160,
+      "account_metadata_status": "fetched",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
+      "account_metadata_snapshot_date": "2026-12-14"
+    },
     "syntaxing": {
       "comment_ids": [
         50889702
@@ -5445,7 +6482,7 @@
       "account_created": "2016-08-05",
       "account_karma": 6762,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:53:54.282352+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "taf2": {
@@ -5589,7 +6626,7 @@
       "account_created": "2023-11-10",
       "account_karma": 1312,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:53:54.282352+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "throwa356262": {
@@ -5616,7 +6653,7 @@
       "account_created": "2026-01-07",
       "account_karma": 2655,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:53:54.282352+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "throwaw12": {
@@ -5671,7 +6708,7 @@
       "account_created": "2020-07-30",
       "account_karma": 126,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:51:40.799578+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "trentnix": {
@@ -5867,9 +6904,9 @@
         "deepseek"
       ],
       "account_created": "2016-04-13",
-      "account_karma": 9485,
+      "account_karma": 9492,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:51:40.799578+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "viraptor": {
@@ -5990,10 +7027,38 @@
       "pattern_categories": [],
       "promotion_targets": [],
       "account_created": "2026-03-03",
-      "account_karma": 5968,
+      "account_karma": 5969,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:53:54.282352+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
+    },
+    "vunderba": {
+      "comment_ids": [
+        50892047
+      ],
+      "comments_in_thread": 1,
+      "insightful_comment_ids": [
+        50892047
+      ],
+      "insightful_comments": 1,
+      "pattern_comment_ids": [],
+      "pattern_comments": 0,
+      "first_hand_comment_ids": [
+        50892047
+      ],
+      "first_hand_comments": 1,
+      "topics": [
+        "code_comments",
+        "model_feedback_loops",
+        "repository_context"
+      ],
+      "pattern_categories": [],
+      "promotion_targets": [],
+      "account_created": null,
+      "account_karma": null,
+      "account_metadata_status": "not_fetched",
+      "account_metadata_fetched_at": null,
+      "account_metadata_snapshot_date": null
     },
     "warabe": {
       "comment_ids": [
@@ -6016,9 +7081,9 @@
         "deepseek"
       ],
       "account_created": "2015-03-01",
-      "account_karma": 333,
+      "account_karma": 335,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:51:40.799578+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "whynotmaybe": {
@@ -6084,7 +7149,7 @@
       "account_created": "2022-11-04",
       "account_karma": 1221,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:53:54.282352+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "wrongnebula": {
@@ -6110,7 +7175,7 @@
       "account_created": "2026-12-14",
       "account_karma": 2,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:53:54.282352+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "wtch98": {
@@ -6185,6 +7250,26 @@
       "account_metadata_fetched_at": null,
       "account_metadata_snapshot_date": null
     },
+    "xeonax": {
+      "comment_ids": [
+        50891799
+      ],
+      "comments_in_thread": 1,
+      "insightful_comment_ids": [],
+      "insightful_comments": 0,
+      "pattern_comment_ids": [],
+      "pattern_comments": 0,
+      "first_hand_comment_ids": [],
+      "first_hand_comments": 0,
+      "topics": [],
+      "pattern_categories": [],
+      "promotion_targets": [],
+      "account_created": null,
+      "account_karma": null,
+      "account_metadata_status": "not_fetched",
+      "account_metadata_fetched_at": null,
+      "account_metadata_snapshot_date": null
+    },
     "xiangzhuo": {
       "comment_ids": [
         50890614
@@ -6234,9 +7319,9 @@
       "pattern_categories": [],
       "promotion_targets": [],
       "account_created": "2023-06-17",
-      "account_karma": 69,
+      "account_karma": 70,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:51:40.799578+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "yfontana": {
@@ -6336,7 +7421,7 @@
       "account_created": "2009-06-05",
       "account_karma": 19855,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:53:54.282352+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     },
     "yxhuvud": {
@@ -6355,6 +7440,32 @@
       "topics": [
         "benchmark_analysis",
         "evaluation_methodology"
+      ],
+      "pattern_categories": [],
+      "promotion_targets": [],
+      "account_created": null,
+      "account_karma": null,
+      "account_metadata_status": "not_fetched",
+      "account_metadata_fetched_at": null,
+      "account_metadata_snapshot_date": null
+    },
+    "zer00eyz": {
+      "comment_ids": [
+        50891610
+      ],
+      "comments_in_thread": 1,
+      "insightful_comment_ids": [
+        50891610
+      ],
+      "insightful_comments": 1,
+      "pattern_comment_ids": [],
+      "pattern_comments": 0,
+      "first_hand_comment_ids": [],
+      "first_hand_comments": 0,
+      "topics": [
+        "cost_aware_evaluation",
+        "documentation_agents",
+        "multi_agent_workflows"
       ],
       "pattern_categories": [],
       "promotion_targets": [],
@@ -6387,7 +7498,40 @@
       "account_created": "2015-02-08",
       "account_karma": 219,
       "account_metadata_status": "fetched",
-      "account_metadata_fetched_at": "2026-12-14T15:53:54.282352+00:00",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
+      "account_metadata_snapshot_date": "2026-12-14"
+    },
+    "zobzu": {
+      "comment_ids": [
+        50892059,
+        50892104
+      ],
+      "comments_in_thread": 2,
+      "insightful_comment_ids": [
+        50892059
+      ],
+      "insightful_comments": 1,
+      "pattern_comment_ids": [
+        50892104
+      ],
+      "pattern_comments": 1,
+      "first_hand_comment_ids": [],
+      "first_hand_comments": 0,
+      "topics": [
+        "model_reproducibility",
+        "open_source_provenance",
+        "training_transparency"
+      ],
+      "pattern_categories": [
+        "cheerful_anecdote"
+      ],
+      "promotion_targets": [
+        "mixed"
+      ],
+      "account_created": "2011-06-27",
+      "account_karma": 5112,
+      "account_metadata_status": "fetched",
+      "account_metadata_fetched_at": "2026-12-14T16:31:24.926567+00:00",
       "account_metadata_snapshot_date": "2026-12-14"
     }
   }
