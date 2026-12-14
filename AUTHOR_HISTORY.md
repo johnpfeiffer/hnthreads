@@ -30,7 +30,7 @@ From the repository root:
 python3 scripts/build-author-index.py --output authors/index.json
 ```
 
-The generator scans every `threads/*/authors.json`, validates each file against its `insightful.json` and optional `astroturf.json`, and aggregates appearances by handle. The resulting index records:
+The generator scans every `threads/*/authors.json`, validates each file against its generated `insightful.full.json` and optional `astroturf.full.json` when present (falling back to legacy `insightful.json` and `astroturf.json`), and aggregates appearances by handle. The resulting index records:
 
 - Thread and comment counts
 - Insightful, first-hand, and pattern contributions

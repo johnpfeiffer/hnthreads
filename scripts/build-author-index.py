@@ -81,6 +81,9 @@ def validate_thread(path):
     assert coverage['pattern_comments'] == len(all_patterns)
 
     insight_path = path.parent / 'insightful.json'
+    full_insight_path = path.parent / 'insightful.full.json'
+    if full_insight_path.exists():
+        insight_path = full_insight_path
     insight = load_json(insight_path)
     expected_insights = {entry_id(row) for row in insight.get('comments', [])}
     assert set(all_insights) == expected_insights, f'Insight index mismatch in {thread_id}'
@@ -96,6 +99,9 @@ def validate_thread(path):
     assert set(all_first_hand) == expected_first_hand, f'First-hand index mismatch in {thread_id}'
 
     astro_path = path.parent / 'astroturf.json'
+    full_astro_path = path.parent / 'astroturf.full.json'
+    if full_astro_path.exists():
+        astro_path = full_astro_path
     expected_patterns = set()
     expected_categories = {handle: set() for handle in authors}
     expected_targets = {handle: set() for handle in authors}
