@@ -1,0 +1,123 @@
+{
+  "repeaters": [
+    {
+      "author": "dizhn",
+      "prior_threads": [
+        50073879
+      ],
+      "matching_deepseek_comment_ids": [
+        50889628
+      ],
+      "deepseek_comment_ids": [
+        50889628
+      ],
+      "matched_pattern": "Recurs the Argon-thread cheerful_anecdote pattern: a subjective preference for Gemini speech style and personality, now paired with an unsupported broad contrast that Claude is grating and dry. This is Google-directed cheer, not DeepSeek-relevant promotion.",
+      "confidence": "high"
+    },
+    {
+      "author": "sergiotapia",
+      "prior_threads": [
+        50073879,
+        50552424
+      ],
+      "matching_deepseek_comment_ids": [
+        50893066
+      ],
+      "deepseek_comment_ids": [
+        50893066
+      ],
+      "matched_pattern": "cheerful_anecdote",
+      "confidence": "high"
+    },
+    {
+      "author": "zf00002",
+      "prior_threads": [
+        50073879
+      ],
+      "matching_deepseek_comment_ids": [
+        50890554
+      ],
+      "deepseek_comment_ids": [
+        50890554
+      ],
+      "matched_pattern": "Recurs the prior low-specificity cheerful empty comparison: 'Seems pretty good so far' and the previous 1017 release was 'pretty clear 2 tiers down', with no task, measurement, or concrete basis. The uncertainty about placement does not supply the missing evidence.",
+      "confidence": "high"
+    }
+  ],
+  "non_repeaters": [
+    {
+      "author": "A_D_E_P_T",
+      "prior_threads": [
+        50073879
+      ],
+      "deepseek_comment_ids": [
+        50890233
+      ],
+      "why": "The current comment is an off-topic Caligula comparison and a link about Dario Amodei, not the prior cheerful first-person model testimonial or an empty capability comparison."
+    },
+    {
+      "author": "WarmWash",
+      "prior_threads": [
+        50276792
+      ],
+      "deepseek_comment_ids": [
+        50891154,
+        50891330,
+        50892176,
+        50892224
+      ],
+      "why": "All four comments debate open-model cybersecurity risks, attacker-defender asymmetry, and corporate control. None contains the prior vague cheerful everyday-model praise or other promotional boosting."
+    },
+    {
+      "author": "algoth1",
+      "prior_threads": [
+        50073879
+      ],
+      "deepseek_comment_ids": [
+        50893701
+      ],
+      "why": "The comment asks a specific question about the flash label versus benchmark results. Its Opus-class comparison is a substantive benchmark observation, not the prior evidence-free prediction that a model will be amazing."
+    },
+    {
+      "author": "anthonyrstevens",
+      "prior_threads": [
+        50073879
+      ],
+      "deepseek_comment_ids": [
+        50891263
+      ],
+      "why": "The current comment is a meta complaint about populist grievances. Although dismissive, it does not defend DeepSeek or another model, repeat a product-directed talking point, or reproduce the prior promotional boosting pattern."
+    },
+    {
+      "author": "bigyabai",
+      "prior_threads": [
+        50073879
+      ],
+      "deepseek_comment_ids": [
+        50894615
+      ],
+      "why": "The comment makes a concrete argument that censorship can weaken defenders and cites a HuggingFace incident. It does not repeat the prior glib lab-defense talking point or otherwise promote DeepSeek."
+    },
+    {
+      "author": "freakynit",
+      "prior_threads": [
+        50073879
+      ],
+      "deepseek_comment_ids": [
+        50890434,
+        50890667
+      ],
+      "why": "The current comments advocate open models and criticize provider rules in broad speculative terms. They do not quote or amplify DeepSeek launch marketing and do not repeat the prior amazed marketing-quote amplification pattern."
+    },
+    {
+      "author": "yipinwong",
+      "prior_threads": [
+        50073879
+      ],
+      "deepseek_comment_ids": [
+        50892720
+      ],
+      "why": "The comment compares subscription and API value and explicitly says the author will not subscribe to Chinese models. It is pricing discussion, not PR-flavored capability promotion like the prior Argon comment."
+    }
+  ]
+}
