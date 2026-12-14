@@ -1,0 +1,2135 @@
+{
+  "thread": {
+    "id": 50889013,
+    "title": "DeepSeek-v4.1-Flash-1214",
+    "url": "https://news.ycombinator.com/item?id=50889013",
+    "source_url": "https://api-docs.deepseek.com/zh-cn/updates/",
+    "posted": "2026-12-14T12:40:17.000Z",
+    "analyzed_at": "2026-12-14",
+    "total_comments": 468,
+    "unique_authors": 303
+  },
+  "fetch_verification": {
+    "algolia_tree_comments": 465,
+    "recovered_item_lookups": 3,
+    "recovered_noshow_replies": 1,
+    "recovered_recent_replies": 2,
+    "rendered_text_repairs": 0,
+    "rendered_html_rows": 469,
+    "unavailable_flagged_parent": 50889582,
+    "firebase_descendants": 468,
+    "morelink_count": 0,
+    "previous_accessible_comments": 395,
+    "new_accessible_comments": 73,
+    "changed_existing_comment_texts": 0,
+    "changed_existing_authors": 0,
+    "exact_rendered_text_matches": 467,
+    "api_text_fallbacks": [
+      {
+        "id": 50889978,
+        "author": "3848488558b",
+        "rendered_text": "[flagged]",
+        "text_source": "algolia_story_tree",
+        "accessible_text_preserved": true
+      }
+    ],
+    "note": "All 468 comments with accessible text were classified. Exactly 467 texts match rendered HN; one existing comment now renders [flagged] but retains unchanged Algolia story-tree text and is explicitly API-backed. One other flagged parent has no accessible text and remains excluded. The current snapshot recovered three rendered-only replies through individual item lookups. The original sweep and its six recoveries and one rendered-text repair remain recorded in the original pipeline."
+  },
+  "methodology": "All 468 accessible comments were semantically classified: the unchanged 395-comment original analysis plus 73 newly accessible comments in an incremental chunk. Existing comment texts and handles were verified unchanged, so their final decisions were retained before a new author-context review. The current source snapshot recovered three rendered-only replies through individual item lookups, one noshow reply and two recent replies. One existing comment now renders [flagged] but retains unchanged Algolia text and is explicitly API-backed; one other flagged parent had no accessible text. The original sweep recovered six replies and repaired one stale [delayed] placeholder, which remains documented in the original pipeline. Independent full-text audits applied strict usefulness and promotional-pattern criteria. A consolidation review adjudicated every incremental disagreement and checked every retained promotion target. Incremental author-context review rescanned 15 comments by flagged authors and audited proposed additions without treating author history as proof of promotion. No new cross-thread repeat candidates appeared in the 73 comments; the original six previously flagged authors who reappeared remain recorded, with repeaters and non-repeaters both preserved. Public HN account creation dates and karma were refreshed for pattern authors and prolific insightful authors. Flags describe rhetorical patterns, never proof of bots, shilling, coordination, or bad faith.",
+  "pipeline": {
+    "main_classification_chunks": 3,
+    "incremental_classification_chunks": 1,
+    "previous_accessible_comments": 395,
+    "new_accessible_comments": 73,
+    "original_pipeline": {
+      "main_classification_chunks": 2,
+      "recovered_comment_chunks": 0,
+      "recovered_item_lookups": 6,
+      "rendered_text_repairs": 1,
+      "consolidation_review_overrides": 2,
+      "post_context_review_overrides": 2,
+      "author_context_comments_rescanned": 29,
+      "initial_insight_candidates": 132,
+      "initial_insight_retained": 124,
+      "audit_insight_additions": 8,
+      "author_context_insight_additions": 0,
+      "author_context_insight_removals": 0,
+      "initial_pattern_candidates": 75,
+      "initial_pattern_retained": 51,
+      "audit_pattern_additions": 4,
+      "author_context_pattern_additions": 1,
+      "author_context_pattern_removals": 0,
+      "affiliation_authors": 0,
+      "repeat_authors_reviewed": 6
+    },
+    "recovered_comment_chunks": 0,
+    "recovered_item_lookups": 3,
+    "rendered_text_repairs": 0,
+    "consolidation_review_overrides": 4,
+    "post_context_review_overrides": 2,
+    "author_context_comments_rescanned": 15,
+    "incremental_initial_insight_candidates": 32,
+    "incremental_initial_insight_retained": 32,
+    "incremental_audit_insight_additions": 1,
+    "author_context_insight_additions": 0,
+    "author_context_insight_removals": 0,
+    "incremental_initial_pattern_candidates": 10,
+    "incremental_initial_pattern_retained": 8,
+    "incremental_audit_pattern_additions": 2,
+    "author_context_pattern_additions": 0,
+    "author_context_pattern_removals": 0,
+    "affiliation_authors": 0,
+    "repeat_authors_reviewed": 6,
+    "new_repeat_candidates": 0
+  },
+  "summary": {
+    "flagged_comments": 66,
+    "unique_flagged_authors": 63,
+    "by_category": {
+      "disclosed_deepseek": 0,
+      "cheerful_anecdote": 54,
+      "boosting": 18
+    },
+    "by_confidence": {
+      "high": 43,
+      "medium": 23,
+      "low": 0
+    },
+    "deepseek_relevant_pattern_comments": 54,
+    "deepseek_relevant_share_of_classifiable_thread": 11.5,
+    "competitor_directed_cheer_comments": 11,
+    "mixed_target_pattern_comments": 3,
+    "disclosed_deepseek_authors": 0,
+    "pre_disclosure_comments": [],
+    "accounts_created_within_6wks_of_thread": [
+      "nkggjk",
+      "frostbyte64",
+      "wrongnebula",
+      "bytenary",
+      "AIShill101"
+    ],
+    "young_account_details": [
+      {
+        "author": "nkggjk",
+        "account_created": "2026-12-14",
+        "account_karma": 149,
+        "comment_ids": [
+          50889194,
+          50889301
+        ],
+        "deepseek_relevant_pattern": true
+      },
+      {
+        "author": "frostbyte64",
+        "account_created": "2026-12-02",
+        "account_karma": 514,
+        "comment_ids": [
+          50889272
+        ],
+        "deepseek_relevant_pattern": true
+      },
+      {
+        "author": "wrongnebula",
+        "account_created": "2026-12-14",
+        "account_karma": 2,
+        "comment_ids": [
+          50890498
+        ],
+        "deepseek_relevant_pattern": true
+      },
+      {
+        "author": "bytenary",
+        "account_created": "2026-12-01",
+        "account_karma": 1,
+        "comment_ids": [
+          50890564
+        ],
+        "deepseek_relevant_pattern": true
+      },
+      {
+        "author": "AIShill101",
+        "account_created": "2026-11-20",
+        "account_karma": 9,
+        "comment_ids": [
+          50892033
+        ],
+        "deepseek_relevant_pattern": true
+      }
+    ],
+    "accounts_created_within_1wk_of_thread": [
+      "nkggjk",
+      "wrongnebula"
+    ],
+    "repeat_summary": {
+      "previously_flagged_authors_reappearing": 6,
+      "repeaters": 2,
+      "non_repeaters": 4
+    },
+    "repeat_offenders": [
+      {
+        "author": "dizhn",
+        "prior_threads": [
+          50073879
+        ],
+        "matching_deepseek_comment_ids": [
+          50889628
+        ],
+        "matched_pattern": "Recurs the Argon-thread cheerful_anecdote pattern: a subjective preference for Gemini speech style and personality, now paired with an unsupported broad contrast that Claude is grating and dry. This is Google-directed cheer, not DeepSeek-relevant promotion.",
+        "confidence": "high"
+      },
+      {
+        "author": "zf00002",
+        "prior_threads": [
+          50073879
+        ],
+        "matching_deepseek_comment_ids": [
+          50890554
+        ],
+        "matched_pattern": "Recurs the prior low-specificity cheerful empty comparison: 'Seems pretty good so far' and the previous 1017 release was 'pretty clear 2 tiers down', with no task, measurement, or concrete basis. The uncertainty about placement does not supply the missing evidence.",
+        "confidence": "high"
+      }
+    ],
+    "repeat_non_repeaters": [
+      {
+        "author": "A_D_E_P_T",
+        "prior_threads": [
+          50073879
+        ],
+        "deepseek_comment_ids": [
+          50890233
+        ],
+        "why": "The current comment is an off-topic Caligula comparison and a link about Dario Amodei, not the prior cheerful first-person model testimonial or an empty capability comparison."
+      },
+      {
+        "author": "WarmWash",
+        "prior_threads": [
+          50276792
+        ],
+        "deepseek_comment_ids": [
+          50891154,
+          50891330
+        ],
+        "why": "Both comments engage in concrete, albeit debatable, open-model safety arguments about corporate controls and hospital attacks. Neither contains the prior vague cheerful everyday-model anecdote."
+      },
+      {
+        "author": "anthonyrstevens",
+        "prior_threads": [
+          50073879
+        ],
+        "deepseek_comment_ids": [
+          50891263
+        ],
+        "why": "The current comment is a meta complaint about populist grievances. Although dismissive, it does not defend DeepSeek or another model, repeat a product-directed talking point, or reproduce the prior promotional boosting pattern."
+      },
+      {
+        "author": "freakynit",
+        "prior_threads": [
+          50073879
+        ],
+        "deepseek_comment_ids": [
+          50890434,
+          50890667
+        ],
+        "why": "The current comments advocate open models and criticize provider rules in broad speculative terms. They do not quote or amplify DeepSeek launch marketing and do not repeat the prior amazed marketing-quote amplification pattern."
+      }
+    ],
+    "account_metadata_unresolved": [],
+    "note": "DeepSeek-relevant counts exclude disclosure-only comments. Competitor cheer is tracked separately. These are rhetorical patterns, not proof of astroturfing or coordinated accounts.",
+    "required_profile_count": 80,
+    "resolved_required_profiles": 80,
+    "required_account_metadata_unresolved": []
+  },
+  "flagged_comments": [
+    {
+      "id": 50889145,
+      "author": "abybaddi009",
+      "url": "https://news.ycombinator.com/item?id=50889145",
+      "created_at": "2026-12-14T12:52:36.000Z",
+      "depth": 1,
+      "parent_author": null,
+      "categories": [
+        "cheerful_anecdote",
+        "insightful"
+      ],
+      "topics": [
+        "first_hand_usage",
+        "cost_efficiency"
+      ],
+      "confidence": "high",
+      "signals": [
+        "first_hand_experience",
+        "named_workflow",
+        "usage_evidence",
+        "concrete_detail",
+        "cheer_tone",
+        "competitor_contrast",
+        "top_level",
+        "cheerleading"
+      ],
+      "why": "Enthusiastically calls the release Darios nightmare and celebrates months of DeepSeek use, while also providing concrete cost evidence.",
+      "text": "Amazing! This is Dario's nightmare coming to fruition. Deepseek should keep releasing models like this. It has been nothing short of amazing to use Deepseek Flash V4.1 1017 since it launched.\n\nEdit: I have been using openrouter and Claude code but I have gotten significantly much more bang for my buck since October. Can't wait to try the new model.\n\nHere's my openrouter activity, notice how the cost drops and tokens increased significantly: https://gist.github.com/user-attachments/assets/9ca5f7bf-81e... (https://gist.github.com/user-attachments/assets/9ca5f7bf-81e3-4691-bf35-5b4bd47f70cd)",
+      "author_comments_in_thread": 2,
+      "account_created": "2021-01-01",
+      "account_karma": 161,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50889194,
+      "author": "nkggjk",
+      "url": "https://news.ycombinator.com/item?id=50889194",
+      "created_at": "2026-12-14T12:56:30.000Z",
+      "depth": 1,
+      "parent_author": null,
+      "categories": [
+        "cheerful_anecdote"
+      ],
+      "topics": null,
+      "confidence": "high",
+      "signals": [
+        "top_level",
+        "low_specificity",
+        "cheer_tone",
+        "empty_praise",
+        "cheerleading"
+      ],
+      "why": "Empty love and greatness praise for DeepSeek with no task or evaluation detail.",
+      "text": "I love DeepSeek.  The models are great, and we can run it on our own servers easily.  Love from Turkey.",
+      "author_comments_in_thread": 5,
+      "account_created": "2026-12-14",
+      "account_karma": 149,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50889200,
+      "author": "warabe",
+      "url": "https://news.ycombinator.com/item?id=50889200",
+      "created_at": "2026-12-14T12:56:47.000Z",
+      "depth": 1,
+      "parent_author": null,
+      "categories": [
+        "cheerful_anecdote"
+      ],
+      "topics": null,
+      "confidence": "high",
+      "signals": [
+        "low_specificity",
+        "empty_praise",
+        "cheer_tone",
+        "top_level",
+        "cheerleading"
+      ],
+      "why": "Thanks the DeepSeek team and calls the release amazing and a true contribution without substantive detail.",
+      "text": "Thank you DeepSeek dev team. \nJust amazing!\n\nThis IS the true contribution to the world.",
+      "author_comments_in_thread": 1,
+      "account_created": "2015-03-01",
+      "account_karma": 335,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50889243,
+      "author": "skerit",
+      "url": "https://news.ycombinator.com/item?id=50889243",
+      "created_at": "2026-12-14T12:59:38.000Z",
+      "depth": 1,
+      "parent_author": null,
+      "categories": [
+        "cheerful_anecdote",
+        "insightful"
+      ],
+      "topics": [
+        "first_hand_evaluation",
+        "roleplay_workflow"
+      ],
+      "confidence": "high",
+      "signals": [
+        "top_level",
+        "first_hand_experience",
+        "named_versions",
+        "comparative_evaluation",
+        "cheer_tone",
+        "cheerleading"
+      ],
+      "why": "Celebrates GLM 5.3 Flash as the absolute best and nicest model; the concrete benchmark also supports insight.",
+      "text": "Damn! I just spent this weekend benchmarking a bunch of models on my own roleplay/character harnass. GLM 5.3 Flash came out as the absolute best, most nice model to talk to. But DeepSeek V4.1-1017 Flash was second. I guess I'll have to redo it with v4.1-1214 too.",
+      "author_comments_in_thread": 1,
+      "account_created": "2016-01-22",
+      "account_karma": 1383,
+      "promotion_target": "other",
+      "deepseek_relevant_pattern": false
+    },
+    {
+      "id": 50889272,
+      "author": "frostbyte64",
+      "url": "https://news.ycombinator.com/item?id=50889272",
+      "created_at": "2026-12-14T13:01:42.000Z",
+      "depth": 1,
+      "parent_author": null,
+      "categories": [
+        "cheerful_anecdote"
+      ],
+      "topics": null,
+      "confidence": "high",
+      "signals": [
+        "low_specificity",
+        "cheer_tone",
+        "empty_praise",
+        "top_level",
+        "cheerleading"
+      ],
+      "why": "Christmas-came-early exclamation is pure launch celebration.",
+      "text": "CHRISTMAS CAME EARLY!",
+      "author_comments_in_thread": 1,
+      "account_created": "2026-12-02",
+      "account_karma": 514,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50889275,
+      "author": "yread",
+      "url": "https://news.ycombinator.com/item?id=50889275",
+      "created_at": "2026-12-14T13:01:59.000Z",
+      "depth": 1,
+      "parent_author": null,
+      "categories": [
+        "cheerful_anecdote",
+        "insightful"
+      ],
+      "topics": [
+        "local_deployment",
+        "hardware_requirements"
+      ],
+      "confidence": "high",
+      "signals": [
+        "top_level",
+        "concrete_detail",
+        "hardware_requirements",
+        "cheer_tone",
+        "launch_reaction",
+        "cheerleading"
+      ],
+      "why": "Calls the release a massive improvement without evaluation evidence; the RAM detail is separately useful.",
+      "text": "Looks like a massive improvement. Now just to find a system with 256gb RAM",
+      "author_comments_in_thread": 1,
+      "account_created": "2009-06-05",
+      "account_karma": 19855,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50889301,
+      "author": "nkggjk",
+      "url": "https://news.ycombinator.com/item?id=50889301",
+      "created_at": "2026-12-14T13:03:29.000Z",
+      "depth": 2,
+      "parent_author": "irthomasthomas",
+      "categories": [
+        "cheerful_anecdote"
+      ],
+      "topics": null,
+      "confidence": "high",
+      "signals": [
+        "low_specificity",
+        "cheer_tone",
+        "empty_comparison",
+        "cheerleading"
+      ],
+      "why": "Praises the benchmark numbers and sub-trillion-parameter size without analysis.",
+      "text": "Those numbers look really good for a model with less than a trillion parameters.",
+      "author_comments_in_thread": 5,
+      "account_created": "2026-12-14",
+      "account_karma": 149,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50889347,
+      "author": "ForHackernews",
+      "url": "https://news.ycombinator.com/item?id=50889347",
+      "created_at": "2026-12-14T13:07:17.000Z",
+      "depth": 1,
+      "parent_author": null,
+      "categories": [
+        "cheerful_anecdote",
+        "boosting",
+        "insightful"
+      ],
+      "topics": [
+        "deployment_options",
+        "cost_access"
+      ],
+      "confidence": "high",
+      "signals": [
+        "top_level",
+        "direct_link",
+        "deployment_detail",
+        "cheer_tone",
+        "talking_points",
+        "empty_comparison",
+        "cheerleading"
+      ],
+      "why": "Combines empty DeepSeek greatness praise with an unsupported suggestion that paid Anthropic and OpenAI subscriptions are irrational.",
+      "text": "DeepSeek is great and its strange to me that companies are still paying for Anthropic/OpenAI subscriptions: https://www.dgt.is/blog/2026-10-07-deepseek-freek-out/\n\nIf they are worried about the China angle, they can self-host or pick their fave vendor https://aws.amazon.com/bedrock/deepseek/",
+      "author_comments_in_thread": 2,
+      "account_created": "2013-10-17",
+      "account_karma": 15840,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50889436,
+      "author": "pupppet",
+      "url": "https://news.ycombinator.com/item?id=50889436",
+      "created_at": "2026-12-14T13:15:08.000Z",
+      "depth": 1,
+      "parent_author": null,
+      "categories": [
+        "cheerful_anecdote"
+      ],
+      "topics": null,
+      "confidence": "high",
+      "signals": [
+        "low_specificity",
+        "cheer_tone",
+        "empty_praise",
+        "top_level",
+        "cheerleading"
+      ],
+      "why": "Leads with an unqualified Love DeepSeek endorsement before a versioning complaint.",
+      "text": "Love DeepSeek but come on guys enough with these weird revision numbers, make it 4.2 already.",
+      "author_comments_in_thread": 2,
+      "account_created": "2012-05-24",
+      "account_karma": 3380,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50889449,
+      "author": "segmondy",
+      "url": "https://news.ycombinator.com/item?id=50889449",
+      "created_at": "2026-12-14T13:16:10.000Z",
+      "depth": 3,
+      "parent_author": "NitpickLawyer",
+      "categories": [
+        "cheerful_anecdote",
+        "boosting"
+      ],
+      "topics": null,
+      "confidence": "high",
+      "signals": [
+        "low_specificity",
+        "cheer_tone",
+        "tone_policing",
+        "cheerleading"
+      ],
+      "why": "Uses an unsupported amazing-improvement claim and tells a benchmark critic to admit disliking DeepSeek.",
+      "text": "rubbish, you can't use tables to figure out if a model benchmaxxed.  you at least need to run it, test it, run evals and put it through a battery of tests.   if you don't like deepseek say so!  we saw an amazing improvement from deepseekv4.1-0731 to 4.1-1013 and that was not due to benchmax.  so you can't say the same magic hasn't happened from 1013 to 1214",
+      "author_comments_in_thread": 4,
+      "account_created": "2013-01-30",
+      "account_karma": 9285,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50889518,
+      "author": "small_model",
+      "url": "https://news.ycombinator.com/item?id=50889518",
+      "created_at": "2026-12-14T13:21:24.000Z",
+      "depth": 1,
+      "parent_author": null,
+      "categories": [
+        "cheerful_anecdote",
+        "insightful"
+      ],
+      "topics": [
+        "code_analysis",
+        "latency",
+        "cost_efficiency"
+      ],
+      "confidence": "high",
+      "signals": [
+        "first_hand_experience",
+        "numbers_data",
+        "direct_comparison",
+        "task_specific",
+        "cheer_tone",
+        "top_level",
+        "cheerleading"
+      ],
+      "why": "Celebrates the price and speed as insane and announces a subscription cancellation alongside concrete comparative measurements.",
+      "text": "This is pretty big, I tested a sample prompt on both Astra 6.3 and DS 1214 and DS as 2x as fast and 32x cheaper with similar quality (code analysis task). I think i'm switching to Deepseek and cancelling my sub the price/speed is too insane now.",
+      "author_comments_in_thread": 1,
+      "account_created": "2026-02-05",
+      "account_karma": 356,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50889628,
+      "author": "dizhn",
+      "url": "https://news.ycombinator.com/item?id=50889628",
+      "created_at": "2026-12-14T13:29:09.000Z",
+      "depth": 2,
+      "parent_author": "skerit",
+      "categories": [
+        "cheerful_anecdote",
+        "insightful"
+      ],
+      "topics": [
+        "speech_style",
+        "model_comparison"
+      ],
+      "confidence": "high",
+      "signals": [
+        "first_hand_experience",
+        "named_models",
+        "concrete_observation",
+        "cheerful_personal_preference",
+        "broad_competitor_contrast",
+        "cheerleading"
+      ],
+      "why": "Declares Gemini the current favorite for speech style and tone and adds a broad grating, dry Claude contrast from a day-long subjective impression; the celebratory personal model-preference anecdote is Google-directed, not DeepSeek-directed.",
+      "text": "Not for roleplaying or chat but my current favorite model in speech style and tone is the Gemini family. I had to drop to the included Claude for a day and it has a really grating and dry \"character\" in comparison.",
+      "author_comments_in_thread": 1,
+      "account_created": "2022-03-23",
+      "account_karma": 2171,
+      "promotion_target": "google",
+      "deepseek_relevant_pattern": false
+    },
+    {
+      "id": 50889702,
+      "author": "syntaxing",
+      "url": "https://news.ycombinator.com/item?id=50889702",
+      "created_at": "2026-12-14T13:33:45.000Z",
+      "depth": 1,
+      "parent_author": null,
+      "categories": [
+        "cheerful_anecdote",
+        "boosting"
+      ],
+      "topics": null,
+      "confidence": "high",
+      "signals": [
+        "top_level",
+        "low_specificity",
+        "cheer_tone",
+        "nerf_contrast",
+        "empty_comparison",
+        "cheerleading",
+        "baseless_disparagement"
+      ],
+      "why": "Claims DeepSeek handles 99.9 percent of needs and that Opus was noticeably nerfed without supporting evidence.",
+      "text": "I’ve been pushing back on anyone that tells me they “need” Claude. Opus 5.5 definitely had (past tense because they nerfed it noticeably this past two weeks) it uses but Deepseek Flash 1017 does 99.9% of what you need when you know what you’re doing for code or general task.",
+      "author_comments_in_thread": 1,
+      "account_created": "2016-08-05",
+      "account_karma": 6762,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50889711,
+      "author": "jarym",
+      "url": "https://news.ycombinator.com/item?id=50889711",
+      "created_at": "2026-12-14T13:34:14.000Z",
+      "depth": 1,
+      "parent_author": null,
+      "categories": [
+        "cheerful_anecdote"
+      ],
+      "topics": null,
+      "confidence": "high",
+      "signals": [
+        "low_specificity",
+        "cheer_tone",
+        "empty_comparison",
+        "top_level",
+        "cheerleading"
+      ],
+      "why": "Offers vague Pretty Damn Good praise and task-free comparisons with MiniMax and GLM.",
+      "text": "Truly, coming from Claude and ChatGPT models and dipping my toes in the Open Weight ones, DeepSeek seems to be Pretty Damn Good. I haven't tested so many others but I was less impressed with things like MiniMax and GLM (my experience anyway, for how I use them they didn't work as good for me)",
+      "author_comments_in_thread": 1,
+      "account_created": "2017-01-22",
+      "account_karma": 3620,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50889763,
+      "author": "prtmnth",
+      "url": "https://news.ycombinator.com/item?id=50889763",
+      "created_at": "2026-12-14T13:38:10.000Z",
+      "depth": 1,
+      "parent_author": null,
+      "categories": [
+        "cheerful_anecdote"
+      ],
+      "topics": null,
+      "confidence": "high",
+      "signals": [
+        "cross_platform_observation",
+        "social_proof",
+        "cheer_tone",
+        "low_specificity",
+        "top_level",
+        "cheerleading"
+      ],
+      "why": "Amplifies cross-platform positive sentiment as social proof and predicts a bright future without model evidence.",
+      "text": "Amazing to see the sentiment across HN Twitter and Reddit for DeepSeek and open source models in general. The future is bright.",
+      "author_comments_in_thread": 1,
+      "account_created": "2025-12-12",
+      "account_karma": 127,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50889768,
+      "author": "LoganDark",
+      "url": "https://news.ycombinator.com/item?id=50889768",
+      "created_at": "2026-12-14T13:38:21.000Z",
+      "depth": 1,
+      "parent_author": null,
+      "categories": [
+        "cheerful_anecdote"
+      ],
+      "topics": null,
+      "confidence": "high",
+      "signals": [
+        "top_level",
+        "low_specificity",
+        "cheer_tone",
+        "cheerleading"
+      ],
+      "why": "An enthusiastic instant-switch declaration with no usage evidence or evaluation.",
+      "text": "Switching to this the literal millisecond Baseten Fast becomes available for it",
+      "author_comments_in_thread": 1,
+      "account_created": "2022-07-18",
+      "account_karma": 5059,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50889776,
+      "author": "thway15269037",
+      "url": "https://news.ycombinator.com/item?id=50889776",
+      "created_at": "2026-12-14T13:39:09.000Z",
+      "depth": 3,
+      "parent_author": "jhowards",
+      "categories": [
+        "cheerful_anecdote",
+        "boosting",
+        "insightful"
+      ],
+      "topics": [
+        "coding_tasks",
+        "model_capabilities",
+        "model_comparison"
+      ],
+      "confidence": "high",
+      "signals": [
+        "first_hand_experience",
+        "task_specific",
+        "broad_usage_claim",
+        "cheer_tone",
+        "unsupported_superiority",
+        "cheerleading"
+      ],
+      "why": "Combines enthusiastic personal success claims with the unsupported blanket assertion that DeepSeek is better than Qwen in every regard.",
+      "text": "How do you use them? You can do huge stuff even with Qwen 3.8 or Qwen-Flash-Next, but Deepseek-Flash-v4.1 is better in every regard. I don't understand what you're (not you personally, but people who say that) doing that they \"barely complete\". I did throw gamedev, webdev, hacking old devices, pentest and code recovery from obfuscated proprietary libraries from old incompatible OS -- it solved everything I threw at it.",
+      "author_comments_in_thread": 1,
+      "account_created": "2020-07-30",
+      "account_karma": 126,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50889883,
+      "author": "Aboutplants",
+      "url": "https://news.ycombinator.com/item?id=50889883",
+      "created_at": "2026-12-14T13:48:00.000Z",
+      "depth": 1,
+      "parent_author": null,
+      "categories": [
+        "cheerful_anecdote"
+      ],
+      "topics": null,
+      "confidence": "high",
+      "signals": [
+        "low_specificity",
+        "cheer_tone",
+        "competitor_contrast",
+        "top_level",
+        "cheerleading"
+      ],
+      "why": "Your move Anthropic is a content-free competitive cheer for the DeepSeek release.",
+      "text": "Your move Anthropic",
+      "author_comments_in_thread": 1,
+      "account_created": "2025-08-20",
+      "account_karma": 2208,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50889931,
+      "author": "makapuf",
+      "url": "https://news.ycombinator.com/item?id=50889931",
+      "created_at": "2026-12-14T13:50:53.000Z",
+      "depth": 1,
+      "parent_author": null,
+      "categories": [
+        "cheerful_anecdote"
+      ],
+      "topics": null,
+      "confidence": "high",
+      "signals": [
+        "top_level",
+        "low_specificity",
+        "cheer_tone",
+        "empty_praise",
+        "cheerleading"
+      ],
+      "why": "Celebrates both DeepSeek as a top model and hoped-for Mistral EU hosting as the best of both worlds.",
+      "text": "Nice, can't wait for it to ba available on mistral.ai ! \nEU datacenters, top model ; best of both worlds (literally)",
+      "author_comments_in_thread": 2,
+      "account_created": "2015-12-18",
+      "account_karma": 2753,
+      "promotion_target": "mixed",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50890077,
+      "author": "lewelove",
+      "url": "https://news.ycombinator.com/item?id=50890077",
+      "created_at": "2026-12-14T14:01:08.000Z",
+      "depth": 1,
+      "parent_author": null,
+      "categories": [
+        "cheerful_anecdote"
+      ],
+      "topics": null,
+      "confidence": "high",
+      "signals": [
+        "off_topic",
+        "cheer_tone",
+        "social_proof",
+        "talking_points",
+        "top_level",
+        "cheerleading"
+      ],
+      "why": "Celebrates the release as better than Christmas, amplifies favorable social sentiment, and ends with ideological Team Humanity praise.",
+      "text": "It's better than Christmas for me when DeepSeek drops another model! Can't wait to see ruthless competition on its inference in the coming days.\n\nThe overwhelmingly positive sentiment I see on HN, Twitter, and Reddit towards their unconditional openness captures exactly what it feels like to seize the means of production. Marx would be proud. Another great win for Team Humanity.",
+      "author_comments_in_thread": 2,
+      "account_created": "2026-08-10",
+      "account_karma": 66,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50890165,
+      "author": "hirako2000",
+      "url": "https://news.ycombinator.com/item?id=50890165",
+      "created_at": "2026-12-14T14:06:49.000Z",
+      "depth": 1,
+      "parent_author": null,
+      "categories": [
+        "cheerful_anecdote"
+      ],
+      "topics": null,
+      "confidence": "high",
+      "signals": [
+        "named_model_size",
+        "workflow_goal",
+        "cheer_tone",
+        "unsupported_superiority",
+        "low_specificity",
+        "top_level",
+        "cheerleading"
+      ],
+      "why": "Celebrates Gemini 3.6 Flash as all that is needed without a concrete evaluation or workload result.",
+      "text": "I'm happy\n\nBut using Gemini 3.6 (flash!) I can't see what else is ever needed. Will wait for those frontier models to be so fast and cheap/free that I would use them just for fun.\n\nI'm rather trying to see how a 1B model can do all I need with a good harness.",
+      "author_comments_in_thread": 1,
+      "account_created": "2017-05-24",
+      "account_karma": 2477,
+      "promotion_target": "google",
+      "deepseek_relevant_pattern": false
+    },
+    {
+      "id": 50890186,
+      "author": "wolttam",
+      "url": "https://news.ycombinator.com/item?id=50890186",
+      "created_at": "2026-12-14T14:08:52.000Z",
+      "depth": 1,
+      "parent_author": null,
+      "categories": [
+        "cheerful_anecdote"
+      ],
+      "topics": null,
+      "confidence": "high",
+      "signals": [
+        "top_level",
+        "low_specificity",
+        "cheer_tone",
+        "empty_praise",
+        "cheerleading"
+      ],
+      "why": "Pure celebratory praise for the model checkpoint with no substantive detail.",
+      "text": "Pinch me, I didn’t think we’d see another checkpoint of this beauty of a model.",
+      "author_comments_in_thread": 1,
+      "account_created": "2022-11-04",
+      "account_karma": 1221,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50890338,
+      "author": "Amekedl",
+      "url": "https://news.ycombinator.com/item?id=50890338",
+      "created_at": "2026-12-14T14:20:46.000Z",
+      "depth": 2,
+      "parent_author": "abybaddi009",
+      "categories": [
+        "cheerful_anecdote",
+        "insightful"
+      ],
+      "topics": [
+        "first_hand_evaluation",
+        "local_deployment",
+        "usage_cost"
+      ],
+      "confidence": "high",
+      "signals": [
+        "first_hand_experience",
+        "numbers_data",
+        "hardware_specific",
+        "cheer_tone",
+        "cheerleading"
+      ],
+      "why": "Celebrates the daily-driver model and hopes it surpasses the frontier; concrete usage and cost details support dual listing.",
+      "text": "7B/300 yuan last month so far, 1017 has been my daily driver since release.\nAlso using it locally using RTX PRO 6000 and nvidia's hyperflare inference.\n\nAmazing to see it getting even greater, hopefully, in the reliability aspect it easily surpasses the frontier, although it's not a too model-related cause I suppose ^^",
+      "author_comments_in_thread": 1,
+      "account_created": "2024-11-21",
+      "account_karma": 101,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50890344,
+      "author": "MSFT_Edging",
+      "url": "https://news.ycombinator.com/item?id=50890344",
+      "created_at": "2026-12-14T14:21:16.000Z",
+      "depth": 2,
+      "parent_author": "abybaddi009",
+      "categories": [
+        "cheerful_anecdote",
+        "insightful"
+      ],
+      "topics": [
+        "coding_workflow",
+        "tui_development",
+        "cost_efficiency"
+      ],
+      "confidence": "high",
+      "signals": [
+        "first_hand_experience",
+        "concrete_task",
+        "exact_cost",
+        "cheer_tone",
+        "concrete_detail",
+        "cheerleading"
+      ],
+      "why": "Celebrates a successful DeepSeek project and says one cannot go wrong, while also providing a concrete task and cost.",
+      "text": "I created a TUI for a library I wrote years ago with V4.1 1017 last night. I think it cost me about a nickel. I despise fiddling with UI, but I like the data modeling.\n\nFor this kind of use case, you can't go wrong.",
+      "author_comments_in_thread": 1,
+      "account_created": "2022-01-10",
+      "account_karma": 3848,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50890498,
+      "author": "wrongnebula",
+      "url": "https://news.ycombinator.com/item?id=50890498",
+      "created_at": "2026-12-14T14:31:09.000Z",
+      "depth": 1,
+      "parent_author": null,
+      "categories": [
+        "cheerful_anecdote"
+      ],
+      "topics": null,
+      "confidence": "high",
+      "signals": [
+        "top_level",
+        "low_specificity",
+        "cheer_tone",
+        "empty_praise",
+        "cheerleading"
+      ],
+      "why": "Unreal-performance praise without a task, measurement, or observation.",
+      "text": "Unreal perf really on self improvment",
+      "author_comments_in_thread": 1,
+      "account_created": "2026-12-14",
+      "account_karma": 2,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50890554,
+      "author": "zf00002",
+      "url": "https://news.ycombinator.com/item?id=50890554",
+      "created_at": "2026-12-14T14:35:45.000Z",
+      "depth": 1,
+      "parent_author": null,
+      "categories": [
+        "cheerful_anecdote"
+      ],
+      "topics": null,
+      "confidence": "high",
+      "signals": [
+        "top_level",
+        "low_specificity",
+        "cheer_tone",
+        "empty_comparison",
+        "cheerleading"
+      ],
+      "why": "A vague seems-good reaction and task-free two-tier comparison.",
+      "text": "Seems pretty good so far. The previous 1017 or whatever was pretty clear 2 tiers down. Not sure where to place this yet though.",
+      "author_comments_in_thread": 1,
+      "account_created": "2015-02-08",
+      "account_karma": 219,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50890564,
+      "author": "bytenary",
+      "url": "https://news.ycombinator.com/item?id=50890564",
+      "created_at": "2026-12-14T14:36:34.000Z",
+      "depth": 1,
+      "parent_author": null,
+      "categories": [
+        "cheerful_anecdote"
+      ],
+      "topics": null,
+      "confidence": "high",
+      "signals": [
+        "low_specificity",
+        "cheer_tone",
+        "empty_praise",
+        "top_level",
+        "cheerleading"
+      ],
+      "why": "We are having a blast today is content-free launch celebration.",
+      "text": "We are having a blast today!",
+      "author_comments_in_thread": 1,
+      "account_created": "2026-12-01",
+      "account_karma": 1,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50890603,
+      "author": "ericLKIM",
+      "url": "https://news.ycombinator.com/item?id=50890603",
+      "created_at": "2026-12-14T14:39:35.000Z",
+      "depth": 1,
+      "parent_author": null,
+      "categories": [
+        "cheerful_anecdote"
+      ],
+      "topics": null,
+      "confidence": "high",
+      "signals": [
+        "top_level",
+        "low_specificity",
+        "cheer_tone",
+        "empty_praise",
+        "cheerleading"
+      ],
+      "why": "Calls the release the best Christmas present without substantive evaluation.",
+      "text": "Now it is flash in computer use as well!\nThe best Christmas present for sure.",
+      "author_comments_in_thread": 1,
+      "account_created": "2026-08-22",
+      "account_karma": 3,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50890673,
+      "author": "objektif",
+      "url": "https://news.ycombinator.com/item?id=50890673",
+      "created_at": "2026-12-14T14:44:45.000Z",
+      "depth": 1,
+      "parent_author": null,
+      "categories": [
+        "cheerful_anecdote"
+      ],
+      "topics": null,
+      "confidence": "high",
+      "signals": [
+        "low_specificity",
+        "cheer_tone",
+        "competitor_contrast",
+        "empty_praise",
+        "top_level",
+        "cheerleading"
+      ],
+      "why": "Pairs an attack on Dario with unsupported cultural praise of DeepSeek as non-SV and says the author loves its work.",
+      "text": "Remember when we all thought Dario was the good guy? I just love what DeepSeek is doing. It is especially great because they are not your traditional SV tech bro types.",
+      "author_comments_in_thread": 1,
+      "account_created": "2018-09-13",
+      "account_karma": 213,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50890945,
+      "author": "eur0pa",
+      "url": "https://news.ycombinator.com/item?id=50890945",
+      "created_at": "2026-12-14T15:04:29.000Z",
+      "depth": 2,
+      "parent_author": "ramon156",
+      "categories": [
+        "cheerful_anecdote"
+      ],
+      "topics": null,
+      "confidence": "high",
+      "signals": [
+        "low_specificity",
+        "cheer_tone",
+        "cheerleading"
+      ],
+      "why": "A brief value endorsement without a workload, token count, or other concrete context.",
+      "text": "$2 go a long way on DS",
+      "author_comments_in_thread": 2,
+      "account_created": "2023-02-18",
+      "account_karma": 306,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50890946,
+      "author": "matheusmoreira",
+      "url": "https://news.ycombinator.com/item?id=50890946",
+      "created_at": "2026-12-14T15:04:31.000Z",
+      "depth": 2,
+      "parent_author": "abybaddi009",
+      "categories": [
+        "cheerful_anecdote"
+      ],
+      "topics": null,
+      "confidence": "high",
+      "signals": [
+        "low_specificity",
+        "agree_reply",
+        "cheer_tone",
+        "competitor_contrast",
+        "cheerleading"
+      ],
+      "why": "Repeats the Darios-nightmare framing as a content-free pro-DeepSeek cheer.",
+      "text": "Dario's nightmare is our dream.",
+      "author_comments_in_thread": 3,
+      "account_created": "2016-10-04",
+      "account_karma": 29995,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50891084,
+      "author": "eur0pa",
+      "url": "https://news.ycombinator.com/item?id=50891084",
+      "created_at": "2026-12-14T15:13:19.000Z",
+      "depth": 3,
+      "parent_author": "internet_points",
+      "categories": [
+        "cheerful_anecdote"
+      ],
+      "topics": null,
+      "confidence": "high",
+      "signals": [
+        "low_specificity",
+        "cheer_tone",
+        "empty_praise",
+        "cheerleading"
+      ],
+      "why": "Empty praise for DeepSeek Harness with no supporting detail.",
+      "text": "Deepseek Harness is pretty good",
+      "author_comments_in_thread": 2,
+      "account_created": "2023-02-18",
+      "account_karma": 306,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50891139,
+      "author": "nik736",
+      "url": "https://news.ycombinator.com/item?id=50891139",
+      "created_at": "2026-12-14T15:16:34.000Z",
+      "depth": 1,
+      "parent_author": null,
+      "categories": [
+        "cheerful_anecdote",
+        "insightful"
+      ],
+      "topics": [
+        "provider_availability",
+        "eu_inference"
+      ],
+      "confidence": "high",
+      "signals": [
+        "top_level",
+        "direct_link",
+        "affiliation_disclosure",
+        "provider_specific",
+        "promotional_tone",
+        "seeding"
+      ],
+      "why": "Promotes Nodion EU inference with promising internal-benchmark language; the explicit affiliation is with Nodion, not DeepSeek.",
+      "text": "First internal benchmarks look very promising. If anyone is looking for EU inference we have it running already:\n\nhttps://www.nodion.com/en/ai-inference/\n\nDisclaimer: Founder of Nodion",
+      "author_comments_in_thread": 1,
+      "account_created": "2015-05-09",
+      "account_karma": 1840,
+      "promotion_target": "other",
+      "deepseek_relevant_pattern": false
+    },
+    {
+      "id": 50891147,
+      "author": "abhishekash",
+      "url": "https://news.ycombinator.com/item?id=50891147",
+      "created_at": "2026-12-14T15:16:58.000Z",
+      "depth": 2,
+      "parent_author": "abybaddi009",
+      "categories": [
+        "cheerful_anecdote"
+      ],
+      "topics": null,
+      "confidence": "high",
+      "signals": [
+        "off_topic",
+        "default_model_anecdote",
+        "cheer_tone",
+        "low_specificity",
+        "cheerleading"
+      ],
+      "why": "Calls DeepSeek a go-to workhorse that works amazingly well, with only generic scope-and-feedback advice and no task result.",
+      "text": "Deepseek is my go to workhorse and it works amazingly well with a tight scope and feedback loop to what is expected.",
+      "author_comments_in_thread": 1,
+      "account_created": "2015-07-19",
+      "account_karma": 46,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50891262,
+      "author": "nozzlegear",
+      "url": "https://news.ycombinator.com/item?id=50891262",
+      "created_at": "2026-12-14T15:23:24.000Z",
+      "depth": 2,
+      "parent_author": "dude250711",
+      "categories": [
+        "cheerful_anecdote"
+      ],
+      "topics": null,
+      "confidence": "high",
+      "signals": [
+        "low_specificity",
+        "cheer_tone",
+        "open_weights",
+        "source_text_repaired",
+        "cheerleading"
+      ],
+      "why": "Celebrates DeepSeek distillation and open-weight freedom as 'Based and free (as in freedom) pilled' without technical detail or evaluation; this is pure release cheer.",
+      "text": "> distillation\n\nBased and free (as in freedom) pilled",
+      "author_comments_in_thread": 1,
+      "account_created": "2015-03-29",
+      "account_karma": 5916,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50891601,
+      "author": "nexawave-ai",
+      "url": "https://news.ycombinator.com/item?id=50891601",
+      "created_at": "2026-12-14T15:43:28.000Z",
+      "depth": 1,
+      "parent_author": null,
+      "categories": [
+        "cheerful_anecdote",
+        "insightful"
+      ],
+      "topics": [
+        "agent_harnesses",
+        "eu_data_residency",
+        "inference_costs"
+      ],
+      "confidence": "high",
+      "signals": [
+        "first_hand_experience",
+        "named_product_workflow",
+        "data_residency",
+        "cost_motivation",
+        "launch_celebration",
+        "launch_cheer",
+        "first_person_endorsement"
+      ],
+      "why": "Alongside the useful setup details, the comment enthusiastically emphasizes DeepSeek's savings and explicitly congratulates the team on the launch without quantifying those savings.",
+      "text": "I just got started using Cline in VS Code with hetzner Api inference on GLm 5.3 flash, 320B model (Chat, Code and Vision).\nI like that my data stays in the EU, on EU servers. But I'm hard pressed to use Deepseek now for some of my work, the costs savings are just hard to ignore for a 700 billion + parameter trained model! Wow. Congrats to the DeepSeek team on this launch. I just got my DeepSeek API Key and loaded some credit, now I just need a harness. Any good recommendations?",
+      "author_comments_in_thread": 1,
+      "account_created": "2023-09-02",
+      "account_karma": 51,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50891825,
+      "author": "declan_roberts",
+      "url": "https://news.ycombinator.com/item?id=50891825",
+      "created_at": "2026-12-14T15:56:58.000Z",
+      "depth": 1,
+      "parent_author": null,
+      "categories": [
+        "cheerful_anecdote"
+      ],
+      "topics": null,
+      "confidence": "high",
+      "signals": [
+        "subjective_endorsement",
+        "feature_request",
+        "launch_cheer"
+      ],
+      "why": "Offers unqualified praise that the DeepSeek team is 'really cooking' and anticipation for a Linux x64 harness, with no evaluation or usage evidence.",
+      "text": "The deepseek team is really cooking lately. I hope they release a harness for Linux x64 soon.",
+      "author_comments_in_thread": 1,
+      "account_created": "2023-07-18",
+      "account_karma": 2946,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50891910,
+      "author": "Tade0",
+      "url": "https://news.ycombinator.com/item?id=50891910",
+      "created_at": "2026-12-14T16:01:52.000Z",
+      "depth": 2,
+      "parent_author": "prtmnth",
+      "categories": [
+        "cheerful_anecdote",
+        "boosting",
+        "insightful"
+      ],
+      "topics": [
+        "open_models",
+        "firmware_analysis",
+        "qwen_code_workflows"
+      ],
+      "confidence": "high",
+      "signals": [
+        "first_hand_experience",
+        "exact_model_and_codebase_size",
+        "link_with_context",
+        "unsupported_cross_model_inference",
+        "subjective_excitement",
+        "unsupported_superiority",
+        "subjective_endorsement"
+      ],
+      "why": "After the substantive Qwen anecdote, the comment calls DeepSeek amazing and asserts it is certainly more capable than Qwen despite explicitly saying DeepSeek cannot be run on the author's hardware.",
+      "text": "Open models have reached the \"oh, this is actually useful\" era frontier models did back in spring this year.\n\nToday I set Qwen4 35B loose on Framework's embedded controller firmware[0] asking it where's the part responsible for communication with its PD controllers, as I'm dealing with an issue that only manifests itself in one of the controllers, but not the other.\n\nIt actually answered and now I have a set of PD chip registers I can check out to diagnose what's going on and an answer as to what's so different between the two in terms of software.\n\nA 35B model did this on a 800k+ LoC codebase. I can't run DeepSeek in any form on my hardware, but it's certainly more capable than this version of Qwen and that is amazing.\n\n[0] https://github.com/FrameworkComputer/EmbeddedController/",
+      "author_comments_in_thread": 4,
+      "account_created": "2016-09-18",
+      "account_karma": 13623,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50892033,
+      "author": "AIShill101",
+      "url": "https://news.ycombinator.com/item?id=50892033",
+      "created_at": "2026-12-14T16:09:33.000Z",
+      "depth": 2,
+      "parent_author": "xeonax",
+      "categories": [
+        "cheerful_anecdote"
+      ],
+      "topics": null,
+      "confidence": "high",
+      "signals": [
+        "subjective_excitement",
+        "open_model_ecosystem_hope",
+        "launch_cheer",
+        "vague_prediction"
+      ],
+      "why": "Responds to the DeepSeek capability announcement with 'Umazing' and a hopeful industry-acceleration prediction, without any usage or technical substance.",
+      "text": "Umazing! I really hope this then accelerates other companies in their search for better open weight models. Like Amazon with ergo.",
+      "author_comments_in_thread": 4,
+      "account_created": "2026-11-20",
+      "account_karma": 9,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50889226,
+      "author": "1612elphi",
+      "url": "https://news.ycombinator.com/item?id=50889226",
+      "created_at": "2026-12-14T12:58:23.000Z",
+      "depth": 1,
+      "parent_author": null,
+      "categories": [
+        "cheerful_anecdote"
+      ],
+      "topics": null,
+      "confidence": "medium",
+      "signals": [
+        "low_specificity",
+        "cheer_tone",
+        "benchmark_amplification",
+        "top_level",
+        "cheerleading"
+      ],
+      "why": "Reacts with celebratory amazement to the launch benchmarks; the accuracy hedge does not add analysis.",
+      "text": "If these benchmarks are accurate, hot damn.",
+      "author_comments_in_thread": 1,
+      "account_created": "2026-08-15",
+      "account_karma": 12,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50889290,
+      "author": "maz1b",
+      "url": "https://news.ycombinator.com/item?id=50889290",
+      "created_at": "2026-12-14T13:02:41.000Z",
+      "depth": 1,
+      "parent_author": null,
+      "categories": [
+        "cheerful_anecdote"
+      ],
+      "topics": null,
+      "confidence": "medium",
+      "signals": [
+        "speculation",
+        "cheer_tone",
+        "low_specificity",
+        "top_level",
+        "cheerleading"
+      ],
+      "why": "Pairs benchmark-selection speculation with an unsupported wow-good-update endorsement.",
+      "text": "Seems like they only focused on a certain number of benchmarks for this release, but wow, seems like a pretty good update.",
+      "author_comments_in_thread": 1,
+      "account_created": "2014-06-24",
+      "account_karma": 593,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50889411,
+      "author": "SSLy",
+      "url": "https://news.ycombinator.com/item?id=50889411",
+      "created_at": "2026-12-14T13:12:34.000Z",
+      "depth": 2,
+      "parent_author": "skerit",
+      "categories": [
+        "cheerful_anecdote",
+        "insightful"
+      ],
+      "topics": [
+        "model_workflows",
+        "chat_usage"
+      ],
+      "confidence": "medium",
+      "signals": [
+        "first_hand_experience",
+        "named_version",
+        "workflow_detail",
+        "default_model_anecdote",
+        "cheerleading"
+      ],
+      "why": "A personal default-model endorsement of GLM 5.3 Flash, though its named workflow also provides some substance.",
+      "text": "I still prefer glm-5.3-flash as the generic model for casual chatting / enhanced googling. So not surprised it also works for you.",
+      "author_comments_in_thread": 2,
+      "account_created": "2013-08-26",
+      "account_karma": 2852,
+      "promotion_target": "other",
+      "deepseek_relevant_pattern": false
+    },
+    {
+      "id": 50889634,
+      "author": "jerojero",
+      "url": "https://news.ycombinator.com/item?id=50889634",
+      "created_at": "2026-12-14T13:29:47.000Z",
+      "depth": 1,
+      "parent_author": null,
+      "categories": [
+        "cheerful_anecdote"
+      ],
+      "topics": null,
+      "confidence": "medium",
+      "signals": [
+        "top_level",
+        "low_specificity",
+        "cheer_tone",
+        "talking_points",
+        "cheerleading"
+      ],
+      "why": "Opens with launch celebration and then offers broad unsupported release-strategy claims.",
+      "text": "Great news for me!\n\nI expect the big companies will be making moves soon. It seems they only really release their more powerful models whenever the Chinese open models catch up. That obviously makes sense, but it doesn't seem cost effective.\n\nWell, perhaps things will change when RSI actually happens beyond the words of stock pumpers.",
+      "author_comments_in_thread": 2,
+      "account_created": "2020-08-19",
+      "account_karma": 2044,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50889665,
+      "author": "constantius",
+      "url": "https://news.ycombinator.com/item?id=50889665",
+      "created_at": "2026-12-14T13:31:38.000Z",
+      "depth": 2,
+      "parent_author": "ungovernableCat",
+      "categories": [
+        "cheerful_anecdote",
+        "insightful"
+      ],
+      "topics": [
+        "first_hand_evaluation",
+        "security_reviews",
+        "cost_comparison"
+      ],
+      "confidence": "medium",
+      "signals": [
+        "first_hand_experience",
+        "task_specific",
+        "named_versions",
+        "cheer_tone",
+        "cheerleading"
+      ],
+      "why": "The specific security-review comparison is useful, but unholy leaps at every release is generalized enthusiasm.",
+      "text": "Entirely possible. In my experience, DeepSeek-v4.1-1017 was similar to/better than Opus on certain tasks (especially security reviews): it would take longer and sometimes need more complex prompts, but still remained much cheaper. That this update would have managed to take the fiddling out of the experience, and keep similar quality at a fraction of the cost, seems very plausible to me, given the unholy leaps DeepSeek makes at each of its releases.",
+      "author_comments_in_thread": 3,
+      "account_created": "2025-10-05",
+      "account_karma": 304,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50889668,
+      "author": "ashkankiani",
+      "url": "https://news.ycombinator.com/item?id=50889668",
+      "created_at": "2026-12-14T13:31:41.000Z",
+      "depth": 1,
+      "parent_author": null,
+      "categories": [
+        "cheerful_anecdote"
+      ],
+      "topics": null,
+      "confidence": "medium",
+      "signals": [
+        "task_specific",
+        "named_models",
+        "cheer_tone",
+        "prediction",
+        "untested_switching_claim",
+        "top_level",
+        "cheerleading"
+      ],
+      "why": "Enthusiastically anticipates replacing Kimi with DeepSeek despite not having tested the new release.",
+      "text": "Excited to try it out. If it's even just a little smarter than 1017 then I can probably stop using kimi k3.1 for lean proofs and switch to it.",
+      "author_comments_in_thread": 2,
+      "account_created": "2019-10-18",
+      "account_karma": 813,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50889749,
+      "author": "ramon156",
+      "url": "https://news.ycombinator.com/item?id=50889749",
+      "created_at": "2026-12-14T13:37:09.000Z",
+      "depth": 1,
+      "parent_author": null,
+      "categories": [
+        "cheerful_anecdote",
+        "insightful"
+      ],
+      "topics": [
+        "subscription_pricing",
+        "model_routing",
+        "vision"
+      ],
+      "confidence": "medium",
+      "signals": [
+        "first_hand_experience",
+        "exact_pricing",
+        "named_workflow",
+        "cheer_tone",
+        "provider_endorsement",
+        "top_level",
+        "cheerleading"
+      ],
+      "why": "Celebrates the new Radius subscription and expresses a preference for supporting that provider; the concrete pricing workflow is separately retained as insight.",
+      "text": "This is pretty big.\n\nI'm glad radius came with a subscription last week. I'd rather support those and pick my frontier flavor whenever, then drive a cheap model like deepseek through tokens.\n\nThis is much better than ~$60 a month (Gemini, OAI, Ant) and feeling like i need to empty my usage every week.\n\nIf Deepseek Flash's Vision in this version is better than previous, I might even skip Radius and stay on Deepseek's platform",
+      "author_comments_in_thread": 1,
+      "account_created": "2023-01-04",
+      "account_karma": 3461,
+      "promotion_target": "other",
+      "deepseek_relevant_pattern": false
+    },
+    {
+      "id": 50889924,
+      "author": "NitpickLawyer",
+      "url": "https://news.ycombinator.com/item?id=50889924",
+      "created_at": "2026-12-14T13:50:30.000Z",
+      "depth": 4,
+      "parent_author": "segmondy",
+      "categories": [
+        "cheerful_anecdote",
+        "insightful"
+      ],
+      "topics": [
+        "open_weights",
+        "serving_efficiency",
+        "pricing_pressure"
+      ],
+      "confidence": "medium",
+      "signals": [
+        "technical_reasoning",
+        "architecture_detail",
+        "market_analysis",
+        "cheer_tone",
+        "technical_detail",
+        "open_model_praise",
+        "cheerleading"
+      ],
+      "why": "Uses celebratory language such as amazing and we are lucky while also supplying substantive open-model and serving analysis.",
+      "text": ">  if you don't like deepseek say so!\n\nIt's absolutely not that. Any open model is a good model, and ds models are amazing at architecture advances, cost/perf pareto and so on. They're also incredibly efficient to serve to many concurrent users (very efficient kv cache). We are lucky to have them.\n\nThe true advantage of open models is that whatever capabilities they have, will be here forever. No lab can \"pull it back\", or deprecate it or whatever. And it puts a ton of pressure price-wise for frontier models to remain \"honest\" in serving their cheap model line as well. So win-win for us users.\n\n> and that was not due to benchmax.\n\nwe will agree to disagree :)",
+      "author_comments_in_thread": 4,
+      "account_created": "2024-09-28",
+      "account_karma": 6222,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50890022,
+      "author": "skeptic_ai",
+      "url": "https://news.ycombinator.com/item?id=50890022",
+      "created_at": "2026-12-14T13:57:43.000Z",
+      "depth": 2,
+      "parent_author": "small_model",
+      "categories": [
+        "cheerful_anecdote"
+      ],
+      "topics": null,
+      "confidence": "medium",
+      "signals": [
+        "low_specificity",
+        "cheer_tone",
+        "hedged_amplification",
+        "cheerleading"
+      ],
+      "why": "Amplifies the parity claim as huge despite the if-true hedge and personal skepticism.",
+      "text": "That’s huge if true. I’ll try later but I personally can’t comprehend how can be on the same level",
+      "author_comments_in_thread": 1,
+      "account_created": "2025-12-10",
+      "account_karma": 133,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50890576,
+      "author": "lewelove",
+      "url": "https://news.ycombinator.com/item?id=50890576",
+      "created_at": "2026-12-14T14:37:19.000Z",
+      "depth": 6,
+      "parent_author": "_fw",
+      "categories": [
+        "cheerful_anecdote"
+      ],
+      "topics": null,
+      "confidence": "medium",
+      "signals": [
+        "low_specificity",
+        "agree_reply",
+        "cheer_tone",
+        "cheerleading"
+      ],
+      "why": "A low-effort agreement reply amplifying the preceding celebratory sentiment.",
+      "text": "Make it two.",
+      "author_comments_in_thread": 2,
+      "account_created": "2026-08-10",
+      "account_karma": 66,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50890693,
+      "author": "vintermann",
+      "url": "https://news.ycombinator.com/item?id=50890693",
+      "created_at": "2026-12-14T14:46:04.000Z",
+      "depth": 2,
+      "parent_author": "SwamyM",
+      "categories": [
+        "cheerful_anecdote",
+        "boosting",
+        "insightful"
+      ],
+      "topics": [
+        "provider_pricing",
+        "serving_performance"
+      ],
+      "confidence": "medium",
+      "signals": [
+        "concrete_detail",
+        "cost_comparison",
+        "cheer_tone",
+        "talking_points",
+        "competitor_disparagement",
+        "cheerleading",
+        "baseless_disparagement"
+      ],
+      "why": "Directly recommends DeepSeek using cheapest-API and hosting-superiority claims while disparaging other providers as playing games.",
+      "text": "Unless you intend to use it on something you absolutely don't want China to see, why not just use DeepSeek directly? Unike other providers, they don't play games with subscription, the API price is the cheapest there is. And I think they may get better cache hit rates than most providers; hosting it well is one of their great strengths (although they open sourced that too!)",
+      "author_comments_in_thread": 11,
+      "account_created": "2016-04-13",
+      "account_karma": 9492,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50890731,
+      "author": "throwa356262",
+      "url": "https://news.ycombinator.com/item?id=50890731",
+      "created_at": "2026-12-14T14:49:03.000Z",
+      "depth": 5,
+      "parent_author": "Mashimo",
+      "categories": [
+        "cheerful_anecdote"
+      ],
+      "topics": null,
+      "confidence": "medium",
+      "signals": [
+        "low_specificity",
+        "cheer_tone",
+        "cheerleading"
+      ],
+      "why": "Calls DeepSeek with its own harness a different beast but supplies no task or comparison detail.",
+      "text": "DS flash with their own harness is a different beast. Give it a try if you can.",
+      "author_comments_in_thread": 2,
+      "account_created": "2026-01-07",
+      "account_karma": 2655,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50891577,
+      "author": "shafyy",
+      "url": "https://news.ycombinator.com/item?id=50891577",
+      "created_at": "2026-12-14T15:41:45.000Z",
+      "depth": 1,
+      "parent_author": null,
+      "categories": [
+        "cheerful_anecdote"
+      ],
+      "topics": null,
+      "confidence": "medium",
+      "signals": [
+        "subjective_excitement",
+        "release_celebration",
+        "launch_cheer",
+        "unsupported_progress_inference"
+      ],
+      "why": "Treats the release as refuting skeptics and responds with excitement, but supplies no use case, measurement, or capability evidence.",
+      "text": "There are a lot of sceptics of open-weight models, saying that with anti-destillation practices in place from OpenAI and Anthropic, they will stop improving. Looks like this is not the case. Very exciting.",
+      "author_comments_in_thread": 1,
+      "account_created": "2016-09-10",
+      "account_karma": 6308,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50891835,
+      "author": "drannex",
+      "url": "https://news.ycombinator.com/item?id=50891835",
+      "created_at": "2026-12-14T15:57:11.000Z",
+      "depth": 3,
+      "parent_author": "vintermann",
+      "categories": [
+        "cheerful_anecdote",
+        "insightful"
+      ],
+      "topics": [
+        "opencode_go",
+        "deepseek_api",
+        "cost_and_latency_comparison"
+      ],
+      "confidence": "medium",
+      "signals": [
+        "first_hand_experience",
+        "named_product_workflow",
+        "cost_comparison",
+        "subjective_performance_evaluation",
+        "cache_praise",
+        "first_person_endorsement",
+        "subjective_performance_praise"
+      ],
+      "why": "The hands-on comparison is accompanied by effusive praise of the official cache and unquantified claims that responses feel better, faster, and more inquisitive.",
+      "text": "Tried Opencode Go the last two months, and Deepseek direct ended up being cheaper while using more tokens, for less than the Go+OverageTokens. Their cache system on the official API is incredibe,, and I can't dedicate numbers, but the responses feel better, faster, more inquisitive and better handling in a way.",
+      "author_comments_in_thread": 1,
+      "account_created": "2013-10-21",
+      "account_karma": 1455,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50892104,
+      "author": "zobzu",
+      "url": "https://news.ycombinator.com/item?id=50892104",
+      "created_at": "2026-12-14T16:13:36.000Z",
+      "depth": 3,
+      "parent_author": "jhowards",
+      "categories": [
+        "cheerful_anecdote"
+      ],
+      "topics": null,
+      "confidence": "medium",
+      "signals": [
+        "subjective_endorsement",
+        "unsupported_model_comparison",
+        "cost_budget_claim",
+        "task_free_comparison"
+      ],
+      "why": "Broadly calls GLM and DeepSeek pretty good and amazing relative to older frontier models without a task or first-hand result, making this subjective endorsement rather than a reproducible comparison.",
+      "text": "How dare you actually using them, rather than echo'ing the chamber's thoughts lol.\n\nTo be fair, they're pretty good! They're just not as good, yet anyway.\n\nI think that for folks that do not actually have 1-5k/mo of token budget per dev, its easy to even try the latest glm, deepseek, etc. and find them amazing - they're as amazing as \"frontier\" models were just 6-12 mo ago, so they're a) not lagging all that much ; and b) this is when frontier models became actually really useful (basically when you can start to trust them in auto-mode)",
+      "author_comments_in_thread": 2,
+      "account_created": "2011-06-27",
+      "account_karma": 5112,
+      "promotion_target": "mixed",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50889476,
+      "author": "pmdr",
+      "url": "https://news.ycombinator.com/item?id=50889476",
+      "created_at": "2026-12-14T13:17:44.000Z",
+      "depth": 2,
+      "parent_author": "dude250711",
+      "categories": [
+        "boosting"
+      ],
+      "topics": null,
+      "confidence": "high",
+      "signals": [
+        "low_specificity",
+        "competitor_disparagement",
+        "nerf_contrast",
+        "baseless_disparagement"
+      ],
+      "why": "Asserts unsupported Anthropic nerfing while hoping DeepSeek continues distilling.",
+      "text": "As long as they don't also distill the nerfing Anthropic puts in its models, I really hope they get to keep distilling.",
+      "author_comments_in_thread": 2,
+      "account_created": "2022-12-25",
+      "account_karma": 1250,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50889622,
+      "author": "rfgplk",
+      "url": "https://news.ycombinator.com/item?id=50889622",
+      "created_at": "2026-12-14T13:28:34.000Z",
+      "depth": 1,
+      "parent_author": null,
+      "categories": [
+        "boosting"
+      ],
+      "topics": null,
+      "confidence": "high",
+      "signals": [
+        "top_level",
+        "low_specificity",
+        "competitor_disparagement",
+        "empty_comparison",
+        "baseless_disparagement"
+      ],
+      "why": "Declares Anthropic obsolete and worth zero without evidence in the DeepSeek launch context.",
+      "text": "Anthropic is de facto obsolete. Shorting the stock to $0.",
+      "author_comments_in_thread": 1,
+      "account_created": "2026-06-02",
+      "account_karma": 98,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50891320,
+      "author": "liquicity",
+      "url": "https://news.ycombinator.com/item?id=50891320",
+      "created_at": "2026-12-14T15:26:02.000Z",
+      "depth": 3,
+      "parent_author": "skeptic_ai",
+      "categories": [
+        "boosting"
+      ],
+      "topics": null,
+      "confidence": "high",
+      "signals": [
+        "low_specificity",
+        "empty_comparison",
+        "talking_points",
+        "cheerleading"
+      ],
+      "why": "Claims it is increasingly hard to find any problem DeepSeek cannot solve at a fraction of SOTA cost without task context or evidence.",
+      "text": "I mean OP’s comment doesn’t mean much, you could’ve said the same thing about the previous version of DeepSeek - what matters/is missing is context of the task.. it’s increasingly hard to find a problem deepseek can’t solve with a little longer time, fractions of the cost of SOTA models",
+      "author_comments_in_thread": 1,
+      "account_created": "2017-05-11",
+      "account_karma": 36,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50891432,
+      "author": "arational",
+      "url": "https://news.ycombinator.com/item?id=50891432",
+      "created_at": "2026-12-14T15:32:13.000Z",
+      "depth": 1,
+      "parent_author": null,
+      "categories": [
+        "boosting"
+      ],
+      "topics": null,
+      "confidence": "high",
+      "signals": [
+        "low_specificity",
+        "unsupported_superiority",
+        "competitor_contrast",
+        "cheer_tone",
+        "top_level",
+        "cheerleading"
+      ],
+      "why": "Hypes Astra 6.3s lead and OpenAIs inability to keep pace without supporting evidence.",
+      "text": "Come on, OpenAI just barely caught up with Astra 6.3. They can't catch a breath",
+      "author_comments_in_thread": 1,
+      "account_created": "2025-06-30",
+      "account_karma": 12,
+      "promotion_target": "other",
+      "deepseek_relevant_pattern": false
+    },
+    {
+      "id": 50889399,
+      "author": "jhowards",
+      "url": "https://news.ycombinator.com/item?id=50889399",
+      "created_at": "2026-12-14T13:11:01.000Z",
+      "depth": 2,
+      "parent_author": "ForHackernews",
+      "categories": [
+        "boosting"
+      ],
+      "topics": null,
+      "confidence": "medium",
+      "signals": [
+        "low_specificity",
+        "empty_comparison",
+        "baseless_disparagement"
+      ],
+      "why": "Dismisses local models as unable to complete simple tasks without examples, implicitly boosting the paid alternatives being discussed.",
+      "text": "They're not even remotely on the same level. From experience these local models can barely complete some of the most simple tasks",
+      "author_comments_in_thread": 2,
+      "account_created": "2026-10-23",
+      "account_karma": -2,
+      "promotion_target": "mixed",
+      "deepseek_relevant_pattern": false
+    },
+    {
+      "id": 50889479,
+      "author": "rob",
+      "url": "https://news.ycombinator.com/item?id=50889479",
+      "created_at": "2026-12-14T13:17:56.000Z",
+      "depth": 2,
+      "parent_author": "ForHackernews",
+      "categories": [
+        "boosting"
+      ],
+      "topics": null,
+      "confidence": "medium",
+      "signals": [
+        "ad_hominem",
+        "empty_comparison",
+        "unsupported_superiority",
+        "baseless_disparagement",
+        "off_topic_attack"
+      ],
+      "why": "Asserts frontier/Opus superiority and attacks DeepSeek advocates motives and finances without providing project results or benchmark figures.",
+      "text": "> its strange to me that companies are still paying for Anthropic/OpenAI subscriptions\n\nBecause they're professionals and want to get quality work done every day. I just took a look at the previous version of DeepSeek and it doesn't even come close to Opus 5.5 medium in these intelligence benchmarks.\n\nI wonder if the people who keep advocating it are the people that can't afford the $200 a month subscriptions so they keep trying to gaslight everybody into thinking they're just as good.\n\nAnybody spending more than 30 minutes between the two on a large complex project is going to instantly see the difference in frontier model's favor.",
+      "author_comments_in_thread": 1,
+      "account_created": "2007-04-30",
+      "account_karma": 3175,
+      "promotion_target": "anthropic",
+      "deepseek_relevant_pattern": false
+    },
+    {
+      "id": 50889560,
+      "author": "dev0p",
+      "url": "https://news.ycombinator.com/item?id=50889560",
+      "created_at": "2026-12-14T13:24:01.000Z",
+      "depth": 2,
+      "parent_author": "irthomasthomas",
+      "categories": [
+        "boosting"
+      ],
+      "topics": null,
+      "confidence": "medium",
+      "signals": [
+        "low_specificity",
+        "unsupported_cost_comparison",
+        "empty_comparison",
+        "cheerleading"
+      ],
+      "why": "Uses an unsupported pennies-versus-dollars superiority claim to amplify DeepSeeks benchmark showing without actual prices.",
+      "text": "We really need to include the cost when comparing these scores.\n\nRaw numbers like these are not impressive, until you consider the fact that DeepSeek costs pennies to its competitors' dollars.",
+      "author_comments_in_thread": 1,
+      "account_created": "2024-10-22",
+      "account_karma": 486,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50889973,
+      "author": "sunaookami",
+      "url": "https://news.ycombinator.com/item?id=50889973",
+      "created_at": "2026-12-14T13:53:29.000Z",
+      "depth": 1,
+      "parent_author": null,
+      "categories": [
+        "boosting"
+      ],
+      "topics": null,
+      "confidence": "medium",
+      "signals": [
+        "low_specificity",
+        "unsupported_inferiority",
+        "broad_generalization",
+        "top_level",
+        "baseless_disparagement"
+      ],
+      "why": "Dismisses every Chinese model as unusable from overthinking without a task, example, or measurement. This is baseless disparagement, but no promoted competitor is named, so it is not counted as competitor-directed cheer.",
+      "text": "Does it finally stop overthinking? Every chinese model constantly does it and it drives me nuts, they are frankly unusable.",
+      "author_comments_in_thread": 2,
+      "account_created": "2024-03-12",
+      "account_karma": 3207,
+      "promotion_target": "none",
+      "deepseek_relevant_pattern": false
+    },
+    {
+      "id": 50890293,
+      "author": "atemerev",
+      "url": "https://news.ycombinator.com/item?id=50890293",
+      "created_at": "2026-12-14T14:17:34.000Z",
+      "depth": 2,
+      "parent_author": "sunaookami",
+      "categories": [
+        "boosting"
+      ],
+      "topics": null,
+      "confidence": "medium",
+      "signals": [
+        "named_models",
+        "behavior_comparison",
+        "vendor_defense",
+        "unsupported_inferiority",
+        "empty_comparison",
+        "baseless_disparagement"
+      ],
+      "why": "Defends DeepSeek on overthinking while disparaging Kimi and especially GLM without supporting examples.",
+      "text": "DeepSeek models are not particularly prone to overthinking (as opposed to Kimi and especially GLM)",
+      "author_comments_in_thread": 3,
+      "account_created": "2013-09-17",
+      "account_karma": 7493,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50891709,
+      "author": "hyperpape",
+      "url": "https://news.ycombinator.com/item?id=50891709",
+      "created_at": "2026-12-14T15:49:11.000Z",
+      "depth": 1,
+      "parent_author": null,
+      "categories": [
+        "boosting"
+      ],
+      "topics": null,
+      "confidence": "medium",
+      "signals": [
+        "first_hand_experience",
+        "model_comparison",
+        "cost_tradeoff",
+        "named_versions",
+        "unsupported_superiority",
+        "baseless_disparagement",
+        "task_free_comparison"
+      ],
+      "why": "The comment directly disparages DeepSeek 1017 as 'kind of dumb' and asserts that Kimi K3/K3.1 Pro clearly accomplished more, without a concrete task, measurement, or result. This is unsupported competitor superiority directed at DeepSeek.",
+      "text": "I will use this, because I use open models for things I'm hacking on that don't pay the bills, and paying money to save myself time doesn't currently make much sense. But there's no question to me that the prior iteration (1017) was kind of dumb compared to more capable models--using Kimi K3 or K3.1-pro was clearly getting more accomplished.\n\nWhether that matters for you is an open question. Perhaps you're only doing things that are easy for the model, and then the fact that it's cheap dominates everything else.",
+      "author_comments_in_thread": 1,
+      "account_created": "2012-07-16",
+      "account_karma": 10289,
+      "promotion_target": "other",
+      "deepseek_relevant_pattern": false
+    },
+    {
+      "id": 50891827,
+      "author": "aleqs",
+      "url": "https://news.ycombinator.com/item?id=50891827",
+      "created_at": "2026-12-14T15:57:03.000Z",
+      "depth": 2,
+      "parent_author": "abybaddi009",
+      "categories": [
+        "boosting",
+        "insightful"
+      ],
+      "topics": [
+        "deepseek_api",
+        "openrouter",
+        "subscription_pricing"
+      ],
+      "confidence": "medium",
+      "signals": [
+        "exact_cost_claim",
+        "named_product_workflow",
+        "unsupported_speed_comparison",
+        "unsupported_superiority"
+      ],
+      "why": "Directly declares the DeepSeek API both cheaper and faster than OpenRouter without measurements or a first-hand example; the pricing workflow is useful but the superiority claim is unsupported.",
+      "text": "If you actually care about cost, why would you use OpenRouter? The direct DeepSeek API is both cheaper and faster, and you can get a sub (opencode go or others) that effectively cuts the cost by another 50%",
+      "author_comments_in_thread": 1,
+      "account_created": "2026-04-24",
+      "account_karma": 355,
+      "promotion_target": "deepseek",
+      "deepseek_relevant_pattern": true
+    },
+    {
+      "id": 50891995,
+      "author": "switchbak",
+      "url": "https://news.ycombinator.com/item?id=50891995",
+      "created_at": "2026-12-14T16:06:45.000Z",
+      "depth": 5,
+      "parent_author": "CamperBob2",
+      "categories": [
+        "boosting"
+      ],
+      "topics": null,
+      "confidence": "medium",
+      "signals": [
+        "first_hand_experience",
+        "model_comparison",
+        "unsupported_superiority",
+        "baseless_disparagement"
+      ],
+      "why": "Uses an unqualified 'works great' superiority claim for Google's models while dismissing Opus and Fable communication, without naming tasks, tweaks, or reproducible examples.",
+      "text": "“clear communication from Opus and Fable”, I’ve searched far and wide, and I just haven’t found any tweaks that make this true.\n\nAside from using Google’s models instead, that works great!",
+      "author_comments_in_thread": 1,
+      "account_created": "2014-03-06",
+      "account_karma": 3160,
+      "promotion_target": "google",
+      "deepseek_relevant_pattern": false
+    }
+  ]
+}
