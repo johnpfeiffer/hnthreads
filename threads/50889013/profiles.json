@@ -1,0 +1,744 @@
+{
+  "1612elphi": {
+    "account_created": "2026-08-15",
+    "account_karma": 12,
+    "profile_url": "https://news.ycombinator.com/user?id=1612elphi",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "8cvor6j844qw_d6": {
+    "account_created": "2025-03-14",
+    "account_karma": 791,
+    "profile_url": "https://news.ycombinator.com/user?id=8cvor6j844qw_d6",
+    "status": "ok",
+    "fetched_at": "2026-12-14T18:54:14.624902+00:00"
+  },
+  "AIShill101": {
+    "account_created": "2026-11-20",
+    "account_karma": 9,
+    "profile_url": "https://news.ycombinator.com/user?id=AIShill101",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "Aboutplants": {
+    "account_created": "2025-08-20",
+    "account_karma": 2208,
+    "profile_url": "https://news.ycombinator.com/user?id=Aboutplants",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "Amekedl": {
+    "account_created": "2024-11-21",
+    "account_karma": 101,
+    "profile_url": "https://news.ycombinator.com/user?id=Amekedl",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "ForHackernews": {
+    "account_created": "2013-10-17",
+    "account_karma": 15840,
+    "profile_url": "https://news.ycombinator.com/user?id=ForHackernews",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "Havoc": {
+    "account_created": "2010-10-03",
+    "account_karma": 27597,
+    "profile_url": "https://news.ycombinator.com/user?id=Havoc",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "HeavenFox": {
+    "account_created": "2014-03-10",
+    "account_karma": 1815,
+    "profile_url": "https://news.ycombinator.com/user?id=HeavenFox",
+    "status": "ok",
+    "fetched_at": "2026-12-14T18:54:14.624902+00:00"
+  },
+  "Lithuanian": {
+    "account_created": "2026-05-24",
+    "account_karma": 14,
+    "profile_url": "https://news.ycombinator.com/user?id=Lithuanian",
+    "status": "ok",
+    "fetched_at": "2026-12-14T18:54:14.624902+00:00"
+  },
+  "LoganDark": {
+    "account_created": "2022-07-18",
+    "account_karma": 5059,
+    "profile_url": "https://news.ycombinator.com/user?id=LoganDark",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "MSFT_Edging": {
+    "account_created": "2022-01-10",
+    "account_karma": 3848,
+    "profile_url": "https://news.ycombinator.com/user?id=MSFT_Edging",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "Mashimo": {
+    "account_created": "2018-02-14",
+    "account_karma": 2543,
+    "profile_url": "https://news.ycombinator.com/user?id=Mashimo",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "Mengkudulangsat": {
+    "account_created": "2018-10-22",
+    "account_karma": 1003,
+    "profile_url": "https://news.ycombinator.com/user?id=Mengkudulangsat",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "MrDrMcCoy": {
+    "account_created": "2023-07-26",
+    "account_karma": 1171,
+    "profile_url": "https://news.ycombinator.com/user?id=MrDrMcCoy",
+    "status": "ok",
+    "fetched_at": "2026-12-14T18:54:14.624902+00:00"
+  },
+  "NitpickLawyer": {
+    "account_created": "2024-09-28",
+    "account_karma": 6222,
+    "profile_url": "https://news.ycombinator.com/user?id=NitpickLawyer",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "Obertr": {
+    "account_created": "2018-09-26",
+    "account_karma": 134,
+    "profile_url": "https://news.ycombinator.com/user?id=Obertr",
+    "status": "ok",
+    "fetched_at": "2026-12-14T18:54:14.624902+00:00"
+  },
+  "RussianCow": {
+    "account_created": "2013-05-26",
+    "account_karma": 4302,
+    "profile_url": "https://news.ycombinator.com/user?id=RussianCow",
+    "status": "ok",
+    "fetched_at": "2026-12-14T18:54:14.624902+00:00"
+  },
+  "SSLy": {
+    "account_created": "2013-08-26",
+    "account_karma": 2852,
+    "profile_url": "https://news.ycombinator.com/user?id=SSLy",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "Sparkyte": {
+    "account_created": "2020-08-19",
+    "account_karma": 358,
+    "profile_url": "https://news.ycombinator.com/user?id=Sparkyte",
+    "status": "ok",
+    "fetched_at": "2026-12-14T18:54:14.624902+00:00"
+  },
+  "Tade0": {
+    "account_created": "2016-09-18",
+    "account_karma": 13623,
+    "profile_url": "https://news.ycombinator.com/user?id=Tade0",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "abhishekash": {
+    "account_created": "2015-07-19",
+    "account_karma": 46,
+    "profile_url": "https://news.ycombinator.com/user?id=abhishekash",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "abybaddi009": {
+    "account_created": "2021-01-01",
+    "account_karma": 161,
+    "profile_url": "https://news.ycombinator.com/user?id=abybaddi009",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "akfanta": {
+    "account_created": "2012-10-29",
+    "account_karma": 159,
+    "profile_url": "https://news.ycombinator.com/user?id=akfanta",
+    "status": "ok",
+    "fetched_at": "2026-12-14T18:54:14.624902+00:00"
+  },
+  "akutlay": {
+    "account_created": "2023-03-24",
+    "account_karma": 95,
+    "profile_url": "https://news.ycombinator.com/user?id=akutlay",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "aleqs": {
+    "account_created": "2026-04-24",
+    "account_karma": 355,
+    "profile_url": "https://news.ycombinator.com/user?id=aleqs",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "api": {
+    "account_created": "2007-10-04",
+    "account_karma": 35965,
+    "profile_url": "https://news.ycombinator.com/user?id=api",
+    "status": "ok",
+    "fetched_at": "2026-12-14T18:54:14.624902+00:00"
+  },
+  "arational": {
+    "account_created": "2025-06-30",
+    "account_karma": 12,
+    "profile_url": "https://news.ycombinator.com/user?id=arational",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "ashkankiani": {
+    "account_created": "2019-10-18",
+    "account_karma": 813,
+    "profile_url": "https://news.ycombinator.com/user?id=ashkankiani",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "atemerev": {
+    "account_created": "2013-09-17",
+    "account_karma": 7493,
+    "profile_url": "https://news.ycombinator.com/user?id=atemerev",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "bytenary": {
+    "account_created": "2026-12-01",
+    "account_karma": 1,
+    "profile_url": "https://news.ycombinator.com/user?id=bytenary",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "constantius": {
+    "account_created": "2025-10-05",
+    "account_karma": 304,
+    "profile_url": "https://news.ycombinator.com/user?id=constantius",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "dainiusse": {
+    "account_created": "2020-08-04",
+    "account_karma": 328,
+    "profile_url": "https://news.ycombinator.com/user?id=dainiusse",
+    "status": "ok",
+    "fetched_at": "2026-12-14T18:54:14.624902+00:00"
+  },
+  "declan_roberts": {
+    "account_created": "2023-07-18",
+    "account_karma": 2946,
+    "profile_url": "https://news.ycombinator.com/user?id=declan_roberts",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "derangedHorse": {
+    "account_created": "2018-01-21",
+    "account_karma": 1342,
+    "profile_url": "https://news.ycombinator.com/user?id=derangedHorse",
+    "status": "ok",
+    "fetched_at": "2026-12-14T18:54:14.624902+00:00"
+  },
+  "dev0p": {
+    "account_created": "2024-10-22",
+    "account_karma": 486,
+    "profile_url": "https://news.ycombinator.com/user?id=dev0p",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "dizhn": {
+    "account_created": "2022-03-23",
+    "account_karma": 2171,
+    "profile_url": "https://news.ycombinator.com/user?id=dizhn",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "drannex": {
+    "account_created": "2013-10-21",
+    "account_karma": 1455,
+    "profile_url": "https://news.ycombinator.com/user?id=drannex",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "epolanski": {
+    "account_created": "2020-03-14",
+    "account_karma": 13793,
+    "profile_url": "https://news.ycombinator.com/user?id=epolanski",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "ericLKIM": {
+    "account_created": "2026-08-22",
+    "account_karma": 3,
+    "profile_url": "https://news.ycombinator.com/user?id=ericLKIM",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "esseph": {
+    "account_created": "2024-12-26",
+    "account_karma": 3005,
+    "profile_url": "https://news.ycombinator.com/user?id=esseph",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "eur0pa": {
+    "account_created": "2023-02-18",
+    "account_karma": 306,
+    "profile_url": "https://news.ycombinator.com/user?id=eur0pa",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "fireflysentinel": {
+    "account_created": "2026-09-04",
+    "account_karma": 249,
+    "profile_url": "https://news.ycombinator.com/user?id=fireflysentinel",
+    "status": "ok",
+    "fetched_at": "2026-12-14T18:54:14.624902+00:00"
+  },
+  "flaunf221": {
+    "account_created": "2026-05-08",
+    "account_karma": 154,
+    "profile_url": "https://news.ycombinator.com/user?id=flaunf221",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "frostbyte64": {
+    "account_created": "2026-12-02",
+    "account_karma": 514,
+    "profile_url": "https://news.ycombinator.com/user?id=frostbyte64",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "harias": {
+    "account_created": "2018-03-09",
+    "account_karma": 878,
+    "profile_url": "https://news.ycombinator.com/user?id=harias",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "hirako2000": {
+    "account_created": "2017-05-24",
+    "account_karma": 2477,
+    "profile_url": "https://news.ycombinator.com/user?id=hirako2000",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "hyperpape": {
+    "account_created": "2012-07-16",
+    "account_karma": 10289,
+    "profile_url": "https://news.ycombinator.com/user?id=hyperpape",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "iknowstuff": {
+    "account_created": "2016-09-22",
+    "account_karma": 3190,
+    "profile_url": "https://news.ycombinator.com/user?id=iknowstuff",
+    "status": "ok",
+    "fetched_at": "2026-12-14T18:54:14.624902+00:00"
+  },
+  "irthomasthomas": {
+    "account_created": "2019-12-29",
+    "account_karma": 4506,
+    "profile_url": "https://news.ycombinator.com/user?id=irthomasthomas",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "jacquesm": {
+    "account_created": "2008-12-06",
+    "account_karma": 249290,
+    "profile_url": "https://news.ycombinator.com/user?id=jacquesm",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "jarym": {
+    "account_created": "2017-01-22",
+    "account_karma": 3620,
+    "profile_url": "https://news.ycombinator.com/user?id=jarym",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "jephs": {
+    "account_created": "2026-06-04",
+    "account_karma": 202,
+    "profile_url": "https://news.ycombinator.com/user?id=jephs",
+    "status": "ok",
+    "fetched_at": "2026-12-14T18:54:14.624902+00:00"
+  },
+  "jerojero": {
+    "account_created": "2020-08-19",
+    "account_karma": 2044,
+    "profile_url": "https://news.ycombinator.com/user?id=jerojero",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "jhowards": {
+    "account_created": "2026-10-23",
+    "account_karma": -2,
+    "profile_url": "https://news.ycombinator.com/user?id=jhowards",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "jrflo": {
+    "account_created": "2026-03-19",
+    "account_karma": 2653,
+    "profile_url": "https://news.ycombinator.com/user?id=jrflo",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "kingforaday": {
+    "account_created": "2021-09-20",
+    "account_karma": 403,
+    "profile_url": "https://news.ycombinator.com/user?id=kingforaday",
+    "status": "ok",
+    "fetched_at": "2026-12-14T18:54:14.624902+00:00"
+  },
+  "leventhorizon": {
+    "account_created": "2026-12-10",
+    "account_karma": 10,
+    "profile_url": "https://news.ycombinator.com/user?id=leventhorizon",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "lewelove": {
+    "account_created": "2026-08-10",
+    "account_karma": 66,
+    "profile_url": "https://news.ycombinator.com/user?id=lewelove",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "liquicity": {
+    "account_created": "2017-05-11",
+    "account_karma": 36,
+    "profile_url": "https://news.ycombinator.com/user?id=liquicity",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "makapuf": {
+    "account_created": "2015-12-18",
+    "account_karma": 2753,
+    "profile_url": "https://news.ycombinator.com/user?id=makapuf",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "markstos": {
+    "account_created": "2016-03-24",
+    "account_karma": 2875,
+    "profile_url": "https://news.ycombinator.com/user?id=markstos",
+    "status": "ok",
+    "fetched_at": "2026-12-14T18:54:14.624902+00:00"
+  },
+  "matheusmoreira": {
+    "account_created": "2016-10-04",
+    "account_karma": 29995,
+    "profile_url": "https://news.ycombinator.com/user?id=matheusmoreira",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "maz1b": {
+    "account_created": "2014-06-24",
+    "account_karma": 593,
+    "profile_url": "https://news.ycombinator.com/user?id=maz1b",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "nexawave-ai": {
+    "account_created": "2023-09-02",
+    "account_karma": 51,
+    "profile_url": "https://news.ycombinator.com/user?id=nexawave-ai",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "nik736": {
+    "account_created": "2015-05-09",
+    "account_karma": 1840,
+    "profile_url": "https://news.ycombinator.com/user?id=nik736",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "nkggjk": {
+    "account_created": "2026-12-14",
+    "account_karma": 149,
+    "profile_url": "https://news.ycombinator.com/user?id=nkggjk",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "nolok": {
+    "account_created": "2010-10-08",
+    "account_karma": 13037,
+    "profile_url": "https://news.ycombinator.com/user?id=nolok",
+    "status": "ok",
+    "fetched_at": "2026-12-14T18:54:14.624902+00:00"
+  },
+  "nozzlegear": {
+    "account_created": "2015-03-29",
+    "account_karma": 5916,
+    "profile_url": "https://news.ycombinator.com/user?id=nozzlegear",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "objektif": {
+    "account_created": "2018-09-13",
+    "account_karma": 213,
+    "profile_url": "https://news.ycombinator.com/user?id=objektif",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "ozgrakkurt": {
+    "account_created": "2023-08-18",
+    "account_karma": 1467,
+    "profile_url": "https://news.ycombinator.com/user?id=ozgrakkurt",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "pmdr": {
+    "account_created": "2022-12-25",
+    "account_karma": 1250,
+    "profile_url": "https://news.ycombinator.com/user?id=pmdr",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "prtmnth": {
+    "account_created": "2025-12-12",
+    "account_karma": 127,
+    "profile_url": "https://news.ycombinator.com/user?id=prtmnth",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "pupppet": {
+    "account_created": "2012-05-24",
+    "account_karma": 3380,
+    "profile_url": "https://news.ycombinator.com/user?id=pupppet",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "ramon156": {
+    "account_created": "2023-01-04",
+    "account_karma": 3461,
+    "profile_url": "https://news.ycombinator.com/user?id=ramon156",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "rfgplk": {
+    "account_created": "2026-06-02",
+    "account_karma": 98,
+    "profile_url": "https://news.ycombinator.com/user?id=rfgplk",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "rob": {
+    "account_created": "2007-04-30",
+    "account_karma": 3175,
+    "profile_url": "https://news.ycombinator.com/user?id=rob",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "robinpie": {
+    "account_created": "2026-04-12",
+    "account_karma": 528,
+    "profile_url": "https://news.ycombinator.com/user?id=robinpie",
+    "status": "ok",
+    "fetched_at": "2026-12-14T18:54:14.624902+00:00"
+  },
+  "segmondy": {
+    "account_created": "2013-01-30",
+    "account_karma": 9285,
+    "profile_url": "https://news.ycombinator.com/user?id=segmondy",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "seizethecheese": {
+    "account_created": "2014-01-30",
+    "account_karma": 6371,
+    "profile_url": "https://news.ycombinator.com/user?id=seizethecheese",
+    "status": "ok",
+    "fetched_at": "2026-12-14T18:54:14.624902+00:00"
+  },
+  "sergiotapia": {
+    "account_created": "2012-07-25",
+    "account_karma": 15546,
+    "profile_url": "https://news.ycombinator.com/user?id=sergiotapia",
+    "status": "ok",
+    "fetched_at": "2026-12-14T18:54:14.624902+00:00"
+  },
+  "shafyy": {
+    "account_created": "2016-09-10",
+    "account_karma": 6308,
+    "profile_url": "https://news.ycombinator.com/user?id=shafyy",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "shakerbr": {
+    "account_created": "2026-12-12",
+    "account_karma": 0,
+    "profile_url": "https://news.ycombinator.com/user?id=shakerbr",
+    "status": "ok",
+    "fetched_at": "2026-12-14T18:54:14.624902+00:00"
+  },
+  "sharperguy": {
+    "account_created": "2019-04-09",
+    "account_karma": 930,
+    "profile_url": "https://news.ycombinator.com/user?id=sharperguy",
+    "status": "ok",
+    "fetched_at": "2026-12-14T18:54:14.624902+00:00"
+  },
+  "skeptic_ai": {
+    "account_created": "2025-12-10",
+    "account_karma": 133,
+    "profile_url": "https://news.ycombinator.com/user?id=skeptic_ai",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "skerit": {
+    "account_created": "2016-01-22",
+    "account_karma": 1383,
+    "profile_url": "https://news.ycombinator.com/user?id=skerit",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "skrellm": {
+    "account_created": "2026-06-15",
+    "account_karma": 126,
+    "profile_url": "https://news.ycombinator.com/user?id=skrellm",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "small_model": {
+    "account_created": "2026-02-05",
+    "account_karma": 356,
+    "profile_url": "https://news.ycombinator.com/user?id=small_model",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "sunaookami": {
+    "account_created": "2024-03-12",
+    "account_karma": 3207,
+    "profile_url": "https://news.ycombinator.com/user?id=sunaookami",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "switchbak": {
+    "account_created": "2014-03-06",
+    "account_karma": 3160,
+    "profile_url": "https://news.ycombinator.com/user?id=switchbak",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "syntaxing": {
+    "account_created": "2016-08-05",
+    "account_karma": 6762,
+    "profile_url": "https://news.ycombinator.com/user?id=syntaxing",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "thatsabadlook": {
+    "account_created": "2026-09-24",
+    "account_karma": 428,
+    "profile_url": "https://news.ycombinator.com/user?id=thatsabadlook",
+    "status": "ok",
+    "fetched_at": "2026-12-14T18:54:14.624902+00:00"
+  },
+  "throawayonthe": {
+    "account_created": "2023-11-10",
+    "account_karma": 1312,
+    "profile_url": "https://news.ycombinator.com/user?id=throawayonthe",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "throwa356262": {
+    "account_created": "2026-01-07",
+    "account_karma": 2655,
+    "profile_url": "https://news.ycombinator.com/user?id=throwa356262",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "thway15269037": {
+    "account_created": "2020-07-30",
+    "account_karma": 126,
+    "profile_url": "https://news.ycombinator.com/user?id=thway15269037",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "tokai": {
+    "account_created": "2014-05-20",
+    "account_karma": 10701,
+    "profile_url": "https://news.ycombinator.com/user?id=tokai",
+    "status": "ok",
+    "fetched_at": "2026-12-14T18:54:14.624902+00:00"
+  },
+  "vintermann": {
+    "account_created": "2016-04-13",
+    "account_karma": 9492,
+    "profile_url": "https://news.ycombinator.com/user?id=vintermann",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "vrganj": {
+    "account_created": "2026-03-03",
+    "account_karma": 5969,
+    "profile_url": "https://news.ycombinator.com/user?id=vrganj",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "waple": {
+    "account_created": "2026-12-03",
+    "account_karma": 10,
+    "profile_url": "https://news.ycombinator.com/user?id=waple",
+    "status": "ok",
+    "fetched_at": "2026-12-14T18:54:14.624902+00:00"
+  },
+  "warabe": {
+    "account_created": "2015-03-01",
+    "account_karma": 335,
+    "profile_url": "https://news.ycombinator.com/user?id=warabe",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "wg0": {
+    "account_created": "2020-05-21",
+    "account_karma": 4960,
+    "profile_url": "https://news.ycombinator.com/user?id=wg0",
+    "status": "ok",
+    "fetched_at": "2026-12-14T18:54:14.624902+00:00"
+  },
+  "wolttam": {
+    "account_created": "2022-11-04",
+    "account_karma": 1221,
+    "profile_url": "https://news.ycombinator.com/user?id=wolttam",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "wrongnebula": {
+    "account_created": "2026-12-14",
+    "account_karma": 2,
+    "profile_url": "https://news.ycombinator.com/user?id=wrongnebula",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "xynelius": {
+    "account_created": "2023-06-17",
+    "account_karma": 70,
+    "profile_url": "https://news.ycombinator.com/user?id=xynelius",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "yread": {
+    "account_created": "2009-06-05",
+    "account_karma": 19855,
+    "profile_url": "https://news.ycombinator.com/user?id=yread",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "zf00002": {
+    "account_created": "2015-02-08",
+    "account_karma": 219,
+    "profile_url": "https://news.ycombinator.com/user?id=zf00002",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  },
+  "zobzu": {
+    "account_created": "2011-06-27",
+    "account_karma": 5112,
+    "profile_url": "https://news.ycombinator.com/user?id=zobzu",
+    "status": "ok",
+    "fetched_at": "2026-12-14T16:31:24.926567+00:00"
+  }
+}
